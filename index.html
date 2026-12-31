@@ -14,7 +14,8 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
@@ -24,8 +25,18 @@
     <header class="site-header">
       <div class="page-shell header-bar">
         <a class="brand-mark" href="index.html" aria-current="page">
-          <span class="brand-title">Zillion</span>
-          <span class="brand-subtitle">Cafè &amp; Lounge</span>
+          <img
+            class="brand-logo"
+            src="logo-mark-brass.png"
+            alt=""
+            aria-hidden="true"
+            width="173"
+            height="256"
+          />
+          <span class="brand-text">
+            <span class="brand-title">Zillion</span>
+            <span class="brand-subtitle">Cafè &amp; Lounge</span>
+          </span>
         </a>
 
         <nav class="desktop-nav" aria-label="Primary">
@@ -56,8 +67,18 @@
         <nav class="drawer-sheet" aria-label="Mobile navigation">
           <div class="drawer-top">
             <div class="brand-mark">
-              <span class="brand-title">Zillion</span>
-              <span class="brand-subtitle">Cafè &amp; Lounge</span>
+              <img
+                class="brand-logo"
+                src="logo-mark-brass.png"
+                alt=""
+                aria-hidden="true"
+                width="173"
+                height="256"
+              />
+              <span class="brand-text">
+                <span class="brand-title">Zillion</span>
+                <span class="brand-subtitle">Cafè &amp; Lounge</span>
+              </span>
             </div>
             <button id="drawer-close" class="drawer-close" type="button" autofocus>Close</button>
           </div>
@@ -138,7 +159,10 @@
 
     <footer class="site-footer">
       <div class="page-shell footer-inner">
-        <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM, Fri–Sun 12:00 PM to 1:30 AM</span>
+        <span class="footer-brand">
+          <img class="footer-logo" src="logo-mark-brass.png" alt="" aria-hidden="true" width="173" height="256" />
+          <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM, Fri–Sun 12:00 PM to 1:30 AM</span>
+        </span>
         <div class="footer-links">
           <a class="footer-link tabular" href="tel:+91905199045">+91 90519 99045</a>
           <a class="footer-link" href="https://www.instagram.com/zillioncafe_lounge/" target="_blank" rel="noopener noreferrer">@zillioncafe_lounge</a>
