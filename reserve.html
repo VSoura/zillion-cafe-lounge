@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reserve &amp; Visit | Zillion - Cafè &amp; Lounge</title>
+    <meta
+      name="description"
+      content="Book a table at Zillion - Cafè & Lounge on WhatsApp, check Salt Lake Sector 1 hours, parking, and first-floor staircase access details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header site-header--dark">
+      <div class="page-shell header-bar">
+        <a class="brand-mark" href="index.html">
+          <span class="brand-title">Zillion</span>
+          <span class="brand-subtitle">Cafè &amp; Lounge</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="spaces.html">Spaces</a>
+          <a class="nav-link" href="menu.html">Menu</a>
+          <a class="nav-cta" href="reserve.html" aria-current="page">Reserve table</a>
+        </nav>
+
+        <button
+          id="drawer-open"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          aria-label="Open menu"
+        >
+          <svg class="menu-toggle-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M2.5 5.5H17.5M2.5 10H17.5M2.5 14.5H17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <dialog id="nav-drawer" class="nav-drawer" aria-label="Site navigation">
+      <div class="drawer-scroller">
+        <nav class="drawer-sheet" aria-label="Mobile navigation">
+          <div class="drawer-top">
+            <div class="brand-mark">
+              <span class="brand-title">Zillion</span>
+              <span class="brand-subtitle">Cafè &amp; Lounge</span>
+            </div>
+            <button id="drawer-close" class="drawer-close" type="button" autofocus>Close</button>
+          </div>
+          <ul class="drawer-links">
+            <li><a class="drawer-link" href="index.html">Home</a></li>
+            <li><a class="drawer-link" href="spaces.html">Spaces</a></li>
+            <li><a class="drawer-link" href="menu.html">Menu</a></li>
+            <li><a class="drawer-link" href="reserve.html" aria-current="page">Reserve &amp; visit</a></li>
+          </ul>
+          <a class="drawer-cta" href="reserve.html">Reserve table</a>
+          <div class="drawer-meta">
+            <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM</span>
+            <span class="tabular">Fri–Sun 12:00 PM to 1:30 AM</span>
+            <a class="tabular" href="tel:+91905199045">+91 90519 99045</a>
+          </div>
+        </nav>
+      </div>
+    </dialog>
+
+    <main id="main-content" class="reserve-band">
+      <div class="page-shell reserve-grid">
+        <section class="visit-prose" aria-labelledby="visit-heading">
+          <h1 id="visit-heading" class="page-headline">Visit AD 76 &amp; reserve a table.</h1>
+
+          <p class="visit-text">
+            Find Zillion on the 1st Floor, AD 76, 1st Ave Rd, AD Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064.
+          </p>
+
+          <div class="visit-hours-block">
+            <span class="tabular">Monday to Thursday: 12:00 PM to 12:30 AM</span>
+            <span class="tabular">Friday to Sunday: 12:00 PM to 1:30 AM</span>
+          </div>
+
+          <p class="visit-text">
+            Walk-ins are welcome every day and reservations are accepted for groups, the PS5 room, and late-night lounge tables. Valet parking and free street parking are available outside AD 76. Inside, we offer free Wi-Fi, accept cards and NFC payments, keep a gender-neutral restroom, and welcome both families and larger groups.
+          </p>
+
+          <p class="visit-text">
+            Please note before arriving: the café sits on the first floor via a staircase, with no lift or wheelchair access.
+          </p>
+
+          <div class="visit-actions">
+            <a class="btn-inverse-outline tabular" href="tel:+91905199045">Call +91 90519 99045</a>
+            <a
+              class="btn-inverse-outline"
+              href="https://www.google.com/maps/search/?api=1&query=Zillion+Cafe+%26+Lounge+AD+76+Salt+Lake+Sector+1+Kolkata+700064"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Maps directions
+            </a>
+          </div>
+        </section>
+
+        <section class="booking-slip" aria-labelledby="slip-title">
+          <div>
+            <h2 id="slip-title" class="slip-title">WhatsApp booking slip</h2>
+            <p class="slip-note">
+              Fill in your details to send a pre-filled request directly to our floor team on WhatsApp.
+            </p>
+          </div>
+
+          <form id="booking-form" class="form-grid" novalidate>
+            <div class="field">
+              <label class="field-label" for="guest-name">Name</label>
+              <input
+                class="field-input"
+                id="guest-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+                data-error="name-error"
+              />
+              <span id="name-error" class="field-error">Enter a name for the reservation.</span>
+            </div>
+
+            <div class="form-row-space">
+              <div class="field">
+                <label class="field-label" for="guest-count">Guests</label>
+                <input
+                  class="field-input tabular"
+                  id="guest-count"
+                  name="guests"
+                  type="number"
+                  min="1"
+                  max="25"
+                  value="2"
+                  required
+                  data-error="guests-error"
+                />
+                <span id="guests-error" class="field-error">Enter between 1 and 25 guests.</span>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="booking-space">Preferred space</label>
+                <select class="field-input" id="booking-space" name="space">
+                  <option value="no-preference">Best available table</option>
+                  <option value="live-sushi-bar">Live Sushi Bar</option>
+                  <option value="floral-dining-room">Floral Dining Room</option>
+                  <option value="ps5-games-room">PS5 &amp; Board-Game Room</option>
+                  <option value="private-group-room">Private Group Room (8–10 guests)</option>
+                  <option value="shisha-lounge">Shisha Lounge</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="field">
+                <label class="field-label" for="booking-date">Date</label>
+                <input
+                  class="field-input tabular"
+                  id="booking-date"
+                  name="date"
+                  type="date"
+                  required
+                  data-error="date-error"
+                />
+                <span id="date-error" class="field-error">Choose a date for your visit.</span>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="booking-time">Time (IST)</label>
+                <input
+                  class="field-input tabular"
+                  id="booking-time"
+                  name="time"
+                  type="time"
+                  value="20:00"
+                  required
+                  data-error="time-error"
+                />
+                <span id="time-error" class="field-error">Select a time inside operating hours.</span>
+              </div>
+            </div>
+
+            <div id="hours-feedback" class="hours-feedback" aria-live="polite"></div>
+
+            <div>
+              <p class="field-hint">Message preview sent to +91 90519 99045:</p>
+              <div id="booking-preview" class="slip-preview" aria-label="WhatsApp message preview"></div>
+            </div>
+
+            <div class="slip-buttons">
+              <button type="submit" class="btn-primary">Open WhatsApp booking</button>
+              <button id="copy-booking" type="button" class="btn-inverse-outline">Copy booking message</button>
+            </div>
+            <p id="copy-status" class="copy-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer site-footer--dark">
+      <div class="page-shell footer-inner">
+        <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM, Fri–Sun 12:00 PM to 1:30 AM</span>
+        <div class="footer-links">
+          <a class="footer-link tabular" href="https://wa.me/91905199045" target="_blank" rel="noopener noreferrer">WhatsApp +91 90519 99045</a>
+          <a class="footer-link" href="https://www.instagram.com/zillioncafe_lounge/" target="_blank" rel="noopener noreferrer">@zillioncafe_lounge</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

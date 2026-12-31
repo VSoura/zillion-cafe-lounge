@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zillion - Cafè &amp; Lounge | Salt Lake Sector 1, Kolkata</title>
+    <meta
+      name="description"
+      content="Pure-vegetarian café, live sushi bar, PS5 room, and late-night shisha lounge at AD 76, Salt Lake Sector 1, Kolkata."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="page-shell header-bar">
+        <a class="brand-mark" href="index.html" aria-current="page">
+          <span class="brand-title">Zillion</span>
+          <span class="brand-subtitle">Cafè &amp; Lounge</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="spaces.html">Spaces</a>
+          <a class="nav-link" href="menu.html">Menu</a>
+          <a class="nav-cta" href="reserve.html">Reserve table</a>
+        </nav>
+
+        <button
+          id="drawer-open"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          aria-label="Open menu"
+        >
+          <svg class="menu-toggle-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M2.5 5.5H17.5M2.5 10H17.5M2.5 14.5H17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <dialog id="nav-drawer" class="nav-drawer" aria-label="Site navigation">
+      <div class="drawer-scroller">
+        <nav class="drawer-sheet" aria-label="Mobile navigation">
+          <div class="drawer-top">
+            <div class="brand-mark">
+              <span class="brand-title">Zillion</span>
+              <span class="brand-subtitle">Cafè &amp; Lounge</span>
+            </div>
+            <button id="drawer-close" class="drawer-close" type="button" autofocus>Close</button>
+          </div>
+          <ul class="drawer-links">
+            <li><a class="drawer-link" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="drawer-link" href="spaces.html">Spaces</a></li>
+            <li><a class="drawer-link" href="menu.html">Menu</a></li>
+            <li><a class="drawer-link" href="reserve.html">Reserve &amp; visit</a></li>
+          </ul>
+          <a class="drawer-cta" href="reserve.html">Reserve table</a>
+          <div class="drawer-meta">
+            <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM</span>
+            <span class="tabular">Fri–Sun 12:00 PM to 1:30 AM</span>
+            <a class="tabular" href="tel:+91905199045">+91 90519 99045</a>
+          </div>
+        </nav>
+      </div>
+    </dialog>
+
+    <main id="main-content">
+      <section class="hero-band">
+        <div class="page-shell hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-headline">Pure-veg dining, live sushi, and late nights at AD 76.</h1>
+            <p class="hero-lead">
+              A botanical café and shisha lounge on the first floor in Salt Lake Sector 1, with vegan-friendly plates, live sports, board games, and a PS5 room.
+            </p>
+            <div class="status-line" data-live-status aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="tabular" data-status-text>Checking live hours in Kolkata</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn-primary" href="reserve.html">Reserve via WhatsApp</a>
+              <a class="btn-secondary" href="menu.html">View menu</a>
+            </div>
+          </div>
+
+          <figure class="photo-frame hero-media">
+            <img
+              src="hero-lounge.jpg"
+              alt="Interior lounge at Zillion with hanging botanical greenery, wooden tables, and soft evening light"
+              width="1280"
+              height="853"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="index-band" aria-label="Explore Zillion">
+        <div class="page-shell">
+          <ul class="editorial-index">
+            <li class="editorial-index-row">
+              <a class="editorial-index-link" href="spaces.html">
+                <span class="editorial-index-title">Explore the five spaces</span>
+                <span class="editorial-index-note">Live sushi counter, floral dining room, PS5 room, private group room, and shisha lounge.</span>
+                <span class="editorial-index-action">See rooms</span>
+              </a>
+            </li>
+            <li class="editorial-index-row">
+              <a class="editorial-index-link" href="menu.html">
+                <span class="editorial-index-title">Read the pure-veg kitchen menu</span>
+                <span class="editorial-index-note">Hand-rolled sushi, steamed dim sum, small plates, khow suey, and zero-proof pours.</span>
+                <span class="editorial-index-action">Open menu</span>
+              </a>
+            </li>
+            <li class="editorial-index-row">
+              <a class="editorial-index-link" href="reserve.html">
+                <span class="editorial-index-title">Plan your visit &amp; book AD 76</span>
+                <span class="editorial-index-note">Walk-ins welcome, valet parking, first-floor access details, and direct WhatsApp booking.</span>
+                <span class="editorial-index-action">Book a table</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner">
+        <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM, Fri–Sun 12:00 PM to 1:30 AM</span>
+        <div class="footer-links">
+          <a class="footer-link tabular" href="tel:+91905199045">+91 90519 99045</a>
+          <a class="footer-link" href="https://www.instagram.com/zillioncafe_lounge/" target="_blank" rel="noopener noreferrer">@zillioncafe_lounge</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
