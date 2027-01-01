@@ -4,20 +4,20 @@
    1. Audited Design Tokens
    -------------------------------------------------------------------------- */
 :root {
-  --silk-stone: #f3f5f1;
-  --moss-wash: #e4ece5;
-  --botanical-ink: #162621;
-  --hibiscus-stain: #a63446;
-  --brass-dusk: #9e7432;
+  --skylight-linen: #f2eee7;
+  --walnut-mist: #e5ddd0;
+  --espresso-pine: #201b14;
+  --copper-glaze: #8c4321;
+  --shisha-brass: #9c783a;
 
   /* Derived accessible inks and hairlines */
-  --ink-muted: #3e504a;
-  --ink-inverse-muted: #c6d2cb;
-  --rule-light: rgba(22, 38, 33, 0.16);
-  --rule-strong: rgba(22, 38, 33, 0.28);
-  --rule-dark: rgba(243, 245, 241, 0.22);
-  --rule-dark-strong: rgba(243, 245, 241, 0.36);
-  --hibiscus-hover: #8d293a;
+  --ink-muted: #4e453a;
+  --ink-inverse-muted: #cfc6b6;
+  --rule-light: rgba(32, 27, 20, 0.16);
+  --rule-strong: rgba(32, 27, 20, 0.28);
+  --rule-dark: rgba(242, 238, 231, 0.22);
+  --rule-dark-strong: rgba(242, 238, 231, 0.36);
+  --copper-hover: #733519;
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, serif;
@@ -42,8 +42,8 @@
 }
 
 html {
-  background-color: var(--silk-stone);
-  color: var(--botanical-ink);
+  background-color: var(--skylight-linen);
+  color: var(--espresso-pine);
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.55;
@@ -62,8 +62,8 @@ body {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background-color: var(--silk-stone);
-  color: var(--botanical-ink);
+  background-color: var(--skylight-linen);
+  color: var(--espresso-pine);
   text-rendering: optimizeLegibility;
 }
 
@@ -108,7 +108,7 @@ p {
 
 /* Accessible focus indicator strictly in brass dusk */
 :focus-visible {
-  outline: 2px solid var(--brass-dusk);
+  outline: 2px solid var(--shisha-brass);
   outline-offset: 3px;
 }
 
@@ -118,8 +118,8 @@ p {
   top: 0;
   z-index: 100;
   padding: 0.75rem 1.25rem;
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
+  background-color: var(--espresso-pine);
+  color: var(--skylight-linen);
   text-decoration: none;
   font-weight: 500;
 }
@@ -153,20 +153,20 @@ main {
 
 /* Full-bleed chapter surfaces */
 .surface-stone {
-  background-color: var(--silk-stone);
-  color: var(--botanical-ink);
+  background-color: var(--skylight-linen);
+  color: var(--espresso-pine);
 }
 
 .surface-moss {
-  background-color: var(--moss-wash);
-  color: var(--botanical-ink);
+  background-color: var(--walnut-mist);
+  color: var(--espresso-pine);
   border-top: 1px solid var(--rule-light);
   border-bottom: 1px solid var(--rule-light);
 }
 
 .surface-ink {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
+  background-color: var(--espresso-pine);
+  color: var(--skylight-linen);
 }
 
 .band-space {
@@ -184,7 +184,7 @@ main {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: var(--silk-stone);
+  background-color: var(--skylight-linen);
   border-bottom: 1px solid var(--rule-light);
 }
 
@@ -246,18 +246,18 @@ main {
   font-size: 0.9375rem;
   font-weight: 500;
   padding-block: 0.35rem;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .nav-link:hover {
-  color: var(--hibiscus-stain);
+  color: var(--copper-glaze);
 }
 
 .nav-link[aria-current='page']::after {
   content: '';
   position: absolute;
   inset: auto 0 -1px;
-  border-bottom: 2px solid var(--hibiscus-stain);
+  border-bottom: 2px solid var(--copper-glaze);
 }
 
 .nav-cta {
@@ -265,25 +265,25 @@ main {
   align-items: center;
   justify-content: center;
   padding: 0.62rem 1.15rem;
-  background-color: var(--hibiscus-stain);
+  background-color: var(--copper-glaze);
   color: #ffffff;
   text-decoration: none;
   font-size: 0.9375rem;
   font-weight: 500;
   border-radius: 2px;
   white-space: nowrap;
-  border: 1px solid var(--hibiscus-stain);
+  border: 1px solid var(--copper-glaze);
 }
 
 .nav-cta:hover {
-  background-color: var(--hibiscus-hover);
-  border-color: var(--hibiscus-hover);
+  background-color: var(--copper-hover);
+  border-color: var(--copper-hover);
 }
 
 .nav-cta[aria-current='page'] {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
-  border-color: var(--botanical-ink);
+  background-color: var(--espresso-pine);
+  color: var(--skylight-linen);
+  border-color: var(--espresso-pine);
 }
 
 .menu-toggle {
@@ -332,7 +332,7 @@ main {
 }
 
 .nav-drawer::backdrop {
-  background: var(--botanical-ink);
+  background: var(--espresso-pine);
   opacity: calc(var(--drawer-backdrop) * 0.52);
 }
 
@@ -365,8 +365,8 @@ main {
   display: flex;
   flex-direction: column;
   height: 100svh;
-  background-color: var(--silk-stone);
-  color: var(--botanical-ink);
+  background-color: var(--skylight-linen);
+  color: var(--espresso-pine);
   border-left: 1px solid var(--rule-light);
   padding: 1.25rem 1.5rem 2rem;
   overflow-y: auto;
@@ -437,11 +437,11 @@ main {
   font-size: 1.4rem;
   font-weight: 500;
   text-decoration: none;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .drawer-link[aria-current='page'] {
-  color: var(--hibiscus-stain);
+  color: var(--copper-glaze);
 }
 
 .drawer-meta {
@@ -459,7 +459,7 @@ main {
   align-items: center;
   justify-content: center;
   padding: 0.85rem 1.25rem;
-  background-color: var(--hibiscus-stain);
+  background-color: var(--copper-glaze);
   color: #ffffff;
   text-decoration: none;
   font-size: 0.9375rem;
@@ -475,9 +475,9 @@ main {
   align-items: center;
   justify-content: center;
   padding: 0.88rem 1.45rem;
-  background-color: var(--hibiscus-stain);
+  background-color: var(--copper-glaze);
   color: #ffffff;
-  border: 1px solid var(--hibiscus-stain);
+  border: 1px solid var(--copper-glaze);
   border-radius: 2px;
   text-decoration: none;
   font-size: 0.9375rem;
@@ -487,8 +487,8 @@ main {
 }
 
 .btn-primary:hover {
-  background-color: var(--hibiscus-hover);
-  border-color: var(--hibiscus-hover);
+  background-color: var(--copper-hover);
+  border-color: var(--copper-hover);
 }
 
 .btn-secondary {
@@ -497,7 +497,7 @@ main {
   justify-content: center;
   padding: 0.88rem 1.38rem;
   background-color: transparent;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
   border: 1px solid var(--rule-strong);
   border-radius: 2px;
   text-decoration: none;
@@ -508,8 +508,8 @@ main {
 }
 
 .btn-secondary:hover {
-  background-color: var(--moss-wash);
-  border-color: var(--botanical-ink);
+  background-color: var(--walnut-mist);
+  border-color: var(--espresso-pine);
 }
 
 .btn-inverse-outline {
@@ -518,7 +518,7 @@ main {
   justify-content: center;
   padding: 0.88rem 1.38rem;
   background-color: transparent;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
   border: 1px solid var(--rule-dark-strong);
   border-radius: 2px;
   text-decoration: none;
@@ -529,8 +529,8 @@ main {
 }
 
 .btn-inverse-outline:hover {
-  background-color: rgba(243, 245, 241, 0.08);
-  border-color: var(--silk-stone);
+  background-color: rgba(242, 238, 231, 0.08);
+  border-color: var(--skylight-linen);
 }
 
 .editorial-link {
@@ -539,21 +539,21 @@ main {
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 0.35rem;
-  text-decoration-color: var(--hibiscus-stain);
+  text-decoration-color: var(--copper-glaze);
   text-decoration-thickness: 1.5px;
 }
 
 .editorial-link:hover {
-  color: var(--hibiscus-stain);
+  color: var(--copper-glaze);
 }
 
 .surface-ink .editorial-link {
-  color: var(--silk-stone);
-  text-decoration-color: var(--brass-dusk);
+  color: var(--skylight-linen);
+  text-decoration-color: var(--shisha-brass);
 }
 
 .surface-ink .editorial-link:hover {
-  text-decoration-color: var(--silk-stone);
+  text-decoration-color: var(--skylight-linen);
 }
 
 .status-line {
@@ -561,27 +561,27 @@ main {
   align-items: center;
   gap: 0.55rem;
   font-size: 0.9375rem;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .status-dot {
   width: 0.55rem;
   height: 0.55rem;
   border-radius: 50%;
-  background-color: var(--brass-dusk);
+  background-color: var(--shisha-brass);
   flex-shrink: 0;
 }
 
 .status-dot--closed {
   background-color: transparent;
-  border: 1.5px solid var(--brass-dusk);
+  border: 1.5px solid var(--shisha-brass);
 }
 
 .photo-frame {
   margin: 0;
   overflow: hidden;
   border-radius: 3px;
-  background-color: var(--moss-wash);
+  background-color: var(--walnut-mist);
 }
 
 .photo-frame img {
@@ -706,7 +706,7 @@ main {
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.03em;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .time-axis {
@@ -721,9 +721,9 @@ main {
   height: 3px;
   background: linear-gradient(
     90deg,
-    var(--brass-dusk) 0%,
-    var(--hibiscus-stain) 68%,
-    var(--botanical-ink) 100%
+    var(--shisha-brass) 0%,
+    var(--copper-glaze) 68%,
+    var(--espresso-pine) 100%
   );
 }
 
@@ -806,7 +806,7 @@ main {
 }
 
 .highlight-link:hover .highlight-title {
-  color: var(--hibiscus-stain);
+  color: var(--copper-glaze);
 }
 
 .highlight-copy {
@@ -822,11 +822,11 @@ main {
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 0.32rem;
-  text-decoration-color: var(--hibiscus-stain);
+  text-decoration-color: var(--copper-glaze);
   text-decoration-thickness: 1.5px;
 }
 
-/* Chapter 4: AD 76 Room Index (deep botanical-ink) */
+/* Chapter 4: AD 76 Room Index (deep espresso-pine) */
 .room-index-header {
   display: grid;
   gap: 0.85rem;
@@ -864,12 +864,12 @@ main {
   font-size: clamp(1.65rem, 3.2vw, 2.5rem);
   font-weight: 500;
   line-height: 1.1;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
   transition: color 140ms ease;
 }
 
 .room-index-link:hover .room-index-name {
-  color: #e6cfa4;
+  color: #e5cfa2;
 }
 
 .room-index-desc {
@@ -882,10 +882,10 @@ main {
 .room-index-action {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
   text-decoration: underline;
   text-underline-offset: 0.35rem;
-  text-decoration-color: var(--brass-dusk);
+  text-decoration-color: var(--shisha-brass);
   white-space: nowrap;
 }
 
@@ -944,7 +944,7 @@ main {
   position: sticky;
   top: var(--header-height);
   z-index: 25;
-  background-color: var(--silk-stone);
+  background-color: var(--skylight-linen);
   border-bottom: 1px solid var(--rule-light);
 }
 
@@ -974,18 +974,18 @@ main {
 }
 
 .jump-link:hover {
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .jump-link.is-active {
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .jump-link.is-active::after {
   content: '';
   position: absolute;
   inset: auto 0 -1px;
-  border-bottom: 2px solid var(--hibiscus-stain);
+  border-bottom: 2px solid var(--copper-glaze);
 }
 
 .room-chapter {
@@ -1060,7 +1060,7 @@ main {
 }
 
 .room-meta-line strong {
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
   font-weight: 600;
 }
 
@@ -1069,18 +1069,18 @@ main {
 }
 
 .surface-ink .room-meta-line strong {
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .room-statement-block {
-  border-top: 2px solid var(--botanical-ink);
+  border-top: 2px solid var(--espresso-pine);
   padding-top: clamp(1.5rem, 3vw, 2.25rem);
   display: grid;
   gap: 1.1rem;
 }
 
 .surface-ink .room-statement-block {
-  border-top-color: var(--brass-dusk);
+  border-top-color: var(--shisha-brass);
 }
 
 .room-statement-quote {
@@ -1147,7 +1147,7 @@ main {
   position: sticky;
   top: var(--header-height);
   z-index: 25;
-  background-color: var(--silk-stone);
+  background-color: var(--skylight-linen);
   border-bottom: 1px solid var(--rule-light);
 }
 
@@ -1185,18 +1185,18 @@ main {
 }
 
 .menu-tab:hover {
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .menu-tab[aria-selected='true'] {
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .menu-tab[aria-selected='true']::after {
   content: '';
   position: absolute;
   inset: auto 0 -1px;
-  border-bottom: 2px solid var(--hibiscus-stain);
+  border-bottom: 2px solid var(--copper-glaze);
 }
 
 .vegan-toggle {
@@ -1215,13 +1215,13 @@ main {
 }
 
 .vegan-toggle:hover {
-  background-color: var(--moss-wash);
+  background-color: var(--walnut-mist);
 }
 
 .vegan-toggle[aria-pressed='true'] {
-  background-color: var(--botanical-ink);
-  border-color: var(--botanical-ink);
-  color: var(--silk-stone);
+  background-color: var(--espresso-pine);
+  border-color: var(--espresso-pine);
+  color: var(--skylight-linen);
 }
 
 .menu-chapter[hidden] {
@@ -1256,7 +1256,7 @@ main {
   display: grid;
   gap: 0.55rem;
   padding-bottom: 1.25rem;
-  border-bottom: 1.5px solid var(--botanical-ink);
+  border-bottom: 1.5px solid var(--espresso-pine);
 }
 
 .menu-group-title {
@@ -1303,7 +1303,7 @@ main {
   font-family: var(--font-display);
   font-size: clamp(1.25rem, 1.9vw, 1.45rem);
   font-weight: 500;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .dish-diet {
@@ -1336,8 +1336,8 @@ main {
 }
 
 .menu-empty-box {
-  background-color: var(--moss-wash);
-  border-top: 2px solid var(--botanical-ink);
+  background-color: var(--walnut-mist);
+  border-top: 2px solid var(--espresso-pine);
   padding: clamp(2rem, 4vw, 3rem);
   display: grid;
   gap: 1.1rem;
@@ -1383,7 +1383,7 @@ main {
   font-family: var(--font-display);
   font-size: clamp(1.4rem, 2.4vw, 1.85rem);
   font-weight: 500;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .pairing-copy {
@@ -1427,7 +1427,7 @@ main {
 
 .concierge-heading {
   font-size: clamp(1.75rem, 3.2vw, 2.45rem);
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .concierge-text {
@@ -1444,7 +1444,7 @@ main {
   display: grid;
   gap: 0.65rem;
   font-size: 0.96875rem;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .concierge-links {
@@ -1455,7 +1455,7 @@ main {
 }
 
 .booking-slip {
-  background-color: rgba(243, 245, 241, 0.05);
+  background-color: rgba(242, 238, 231, 0.05);
   border: 1px solid var(--rule-dark);
   border-radius: 3px;
   padding: clamp(1.5rem, 3.5vw, 2.5rem);
@@ -1466,7 +1466,7 @@ main {
 .slip-title {
   font-family: var(--font-display);
   font-size: clamp(1.55rem, 2.6vw, 2rem);
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .slip-note {
@@ -1501,7 +1501,7 @@ main {
 .field-label {
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .field-hint {
@@ -1512,8 +1512,8 @@ main {
 .field-input {
   width: 100%;
   padding: 0.72rem 0.85rem;
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
+  background-color: var(--espresso-pine);
+  color: var(--skylight-linen);
   border: 1px solid var(--rule-dark);
   border-radius: 2px;
   font-size: 0.96875rem;
@@ -1524,19 +1524,23 @@ select.field-input {
   padding-inline-end: 2.2rem;
 }
 
+.field-input::placeholder {
+  color: rgba(207, 198, 182, 0.82);
+}
+
 .field-input:hover {
-  border-color: rgba(243, 245, 241, 0.48);
+  border-color: rgba(242, 238, 231, 0.48);
 }
 
 .field-input:user-invalid,
 .field-input.is-invalid {
-  border-color: #f08e9d;
+  border-color: #e89c7f;
 }
 
 .field-error {
   display: none;
   font-size: 0.84rem;
-  color: #f6b3be;
+  color: #f4b49a;
   line-height: 1.4;
 }
 
@@ -1548,11 +1552,11 @@ select.field-input {
 .hours-feedback {
   display: none;
   padding: 0.85rem 1rem;
-  background-color: rgba(166, 52, 70, 0.24);
-  border-left: 3px solid #f08e9d;
+  background-color: rgba(140, 67, 33, 0.30);
+  border-left: 3px solid #e89c7f;
   font-size: 0.9rem;
   line-height: 1.5;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
 }
 
 .hours-feedback.is-visible {
@@ -1561,7 +1565,7 @@ select.field-input {
 
 .slip-preview {
   padding: 1rem;
-  background-color: rgba(22, 38, 33, 0.65);
+  background-color: rgba(24, 20, 14, 0.58);
   border: 1px solid var(--rule-dark);
   border-radius: 2px;
   font-size: 0.875rem;
@@ -1579,7 +1583,7 @@ select.field-input {
 
 .copy-feedback {
   font-size: 0.875rem;
-  color: var(--silk-stone);
+  color: var(--skylight-linen);
   min-height: 1.25rem;
 }
 
@@ -1648,7 +1652,7 @@ select.field-input {
   font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 500;
   line-height: 1.25;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
 }
 
 .faq-summary::-webkit-details-marker {
@@ -1661,7 +1665,7 @@ select.field-input {
   font-size: 1.4rem;
   font-weight: 400;
   line-height: 1;
-  color: var(--hibiscus-stain);
+  color: var(--copper-glaze);
   flex-shrink: 0;
 }
 
@@ -1681,7 +1685,7 @@ select.field-input {
    10. Shared Footer Strip
    -------------------------------------------------------------------------- */
 .site-footer {
-  background-color: var(--silk-stone);
+  background-color: var(--skylight-linen);
   border-top: 1px solid var(--rule-light);
   padding-block: 2rem;
 }
@@ -1718,11 +1722,11 @@ select.field-input {
 .footer-link {
   text-decoration: none;
   font-weight: 500;
-  color: var(--botanical-ink);
+  color: var(--espresso-pine);
   border-bottom: 1px solid var(--rule-strong);
 }
 
 .footer-link:hover {
-  border-bottom-color: var(--hibiscus-stain);
-  color: var(--hibiscus-stain);
+  border-bottom-color: var(--copper-glaze);
+  color: var(--copper-glaze);
 }

@@ -11,11 +11,11 @@ Four-page mobile-first website prototype for **Zillion - Cafè & Lounge**, a 100
 
 ## Design Tokens
 
-- `--silk-stone: #F3F5F1`
-- `--moss-wash: #E4ECE5`
-- `--botanical-ink: #162621`
-- `--hibiscus-stain: #A63446`
-- `--brass-dusk: #9E7432`
+- `--skylight-linen: #F2EEE7` (primary warm stone canvas)
+- `--walnut-mist: #E5DDD0` (secondary oak-tinted surface)
+- `--espresso-pine: #201B14` (deep lounge shadow / body ink)
+- `--copper-glaze: #8C4321` (burnished copper primary accent)
+- `--shisha-brass: #9C783A` (brushed brass focus rings & live IST status dot)
 - Typefaces: `Fraunces` (display) and `Instrument Sans` (body & UI, tabular numerals for hours and phone numbers)
 
 ## Local preview
