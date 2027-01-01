@@ -6,7 +6,7 @@
     <title>Spaces | Zillion - Cafè &amp; Lounge</title>
     <meta
       name="description"
-      content="Explore the five distinct areas at AD 76: Live Sushi Bar, Floral Dining Room, PS5 & Board-Game Room, Private Group Room, and Shisha Lounge."
+      content="Walk through all five areas at AD 76: Live Sushi & Dim Sum Bar, Floral Dining Room, PS5 & Board-Game Room, Private Group Room (8–10), and Shisha Lounge."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -99,260 +99,179 @@
     </dialog>
 
     <main id="main-content">
-      <section class="page-intro">
+      <section class="surface-stone page-intro">
         <div class="page-shell">
           <h1 class="page-headline">Five rooms across the first floor of AD 76.</h1>
           <p class="page-lead">
-            Pick a seat close to the sushi counter, gather a group for console play, or settle into the shisha lounge past midnight.
+            Every area serves a different kind of visit—front-row seats by the sushi board, daylight tables under botanical installations, console play, private dinners for 8–10, and late-night shisha sofas.
           </p>
         </div>
       </section>
 
-      <section class="spaces-band" aria-label="Room explorer">
-        <div class="page-shell">
-          <div class="tablist-bar" role="tablist" aria-label="Spaces at Zillion" data-space-tablist>
-            <button
-              type="button"
-              role="tab"
-              id="tab-sushi"
-              class="room-tab"
-              aria-selected="true"
-              tabindex="0"
-              data-space-slug="live-sushi-bar"
-            >
-              Live Sushi Bar
-            </button>
-            <button
-              type="button"
-              role="tab"
-              id="tab-floral"
-              class="room-tab"
-              aria-selected="false"
-              tabindex="-1"
-              data-space-slug="floral-dining-room"
-            >
-              Floral Dining Room
-            </button>
-            <button
-              type="button"
-              role="tab"
-              id="tab-ps5"
-              class="room-tab"
-              aria-selected="false"
-              tabindex="-1"
-              data-space-slug="ps5-games-room"
-            >
-              PS5 &amp; Board-Game Room
-            </button>
-            <button
-              type="button"
-              role="tab"
-              id="tab-private"
-              class="room-tab"
-              aria-selected="false"
-              tabindex="-1"
-              data-space-slug="private-group-room"
-            >
-              Private Group Room
-            </button>
-            <button
-              type="button"
-              role="tab"
-              id="tab-shisha"
-              class="room-tab"
-              aria-selected="false"
-              tabindex="-1"
-              data-space-slug="shisha-lounge"
-            >
-              Shisha Lounge
-            </button>
+      <nav class="jump-nav-band" aria-label="Jump to room" data-jump-nav>
+        <div class="page-shell jump-nav-list">
+          <a class="jump-link is-active" href="#live-sushi-bar" aria-current="location">Live Sushi Bar</a>
+          <a class="jump-link" href="#floral-dining-room">Floral Dining</a>
+          <a class="jump-link" href="#ps5-games-room">PS5 &amp; Games</a>
+          <a class="jump-link" href="#private-room">Private Room</a>
+          <a class="jump-link" href="#shisha-lounge">Shisha Lounge</a>
+        </div>
+      </nav>
+
+      <!-- Room 1: Live Sushi & Dim Sum Bar (silk-stone, typographic) -->
+      <section id="live-sushi-bar" class="surface-stone band-space room-chapter" aria-labelledby="sushi-room-title">
+        <div class="page-shell room-layout room-layout--typo">
+          <div class="room-copy-col">
+            <h2 id="sushi-room-title" class="room-chapter-title">Live Sushi &amp; Dim Sum Bar</h2>
+            <p class="room-chapter-summary">
+              Settle right beside the rolling counter to watch avocado and cream cheese maki, crunchy veg tempura sushi, and bamboo baskets of mushroom dimsums come straight off the prep board to your table.
+            </p>
+            <div class="room-meta-prose">
+              <p class="room-meta-line"><strong>Seating fit:</strong> Counter-side seats suited for solo diners, pairs, and small tables wanting front-row service.</p>
+              <p class="room-meta-line"><strong>Best hours to visit:</strong> Calm and focused during weekday lunches from 12:00 PM to 4:00 PM, lively during evening dinner service.</p>
+              <p class="room-meta-line"><strong>Atmosphere:</strong> Warm task light over the station with a moderate dining-room hum; ideal for pairing sushi with craft coffee or a Gondhoraj mojito.</p>
+            </div>
+            <div class="room-action-row">
+              <a class="btn-primary" href="reserve.html?space=live-sushi-bar">Book this space</a>
+              <a class="editorial-link" href="menu.html#sushi-dimsum">See sushi &amp; dim sum menu</a>
+            </div>
           </div>
 
-          <div class="room-panels">
-            <!-- Room 1: Live Sushi Bar (typographic layout) -->
-            <div role="tabpanel" aria-labelledby="tab-sushi" tabindex="0">
-              <div class="room-panel-inner room-panel-inner--type">
-                <div class="room-details">
-                  <h2 class="room-title">Live Sushi Bar</h2>
-                  <p class="room-summary">
-                    Sit right in front of the pure-vegetarian rolling counter as avocado and cream cheese maki, crunchy veg tempura rolls, and bamboo steamers of mushroom dim sum go straight from the board to your plate.
-                  </p>
-                  <div class="room-notes">
-                    <div class="room-note-item">
-                      <span class="room-note-label">Seating fit</span>
-                      <span class="room-note-value">Best for solo guests, pairs, and small tables wanting front-row service.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Atmosphere</span>
-                      <span class="room-note-value">Focused counter energy with warm task light over the prep station.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Sound &amp; pace</span>
-                      <span class="room-note-value">Moderate room hum, ideal for sharing small plates alongside coffee or zero-proof drinks.</span>
-                    </div>
-                  </div>
-                  <div class="room-cta-row">
-                    <a class="btn-primary" href="reserve.html?space=live-sushi-bar">Book this space</a>
-                    <a class="btn-secondary" href="menu.html">See sushi &amp; dim sum</a>
-                  </div>
-                </div>
+          <aside class="room-statement-block" aria-label="Counter note">
+            <p class="room-statement-quote">Freshly rolled vegetarian sushi and steamed dim sum baskets plated straight across the counter.</p>
+            <p class="room-statement-sub">
+              Let our floor hosts know before your order goes in if you prefer vegan-friendly rolls without cream cheese.
+            </p>
+          </aside>
+        </div>
+      </section>
 
-                <aside class="room-typographic-plate" aria-label="Counter atmosphere note">
-                  <p class="plate-quote">Freshly rolled vegetarian sushi and hot dim sum baskets served straight across the counter.</p>
-                  <p class="plate-meta">
-                    Ask our floor hosts for vegan-friendly roll suggestions before the kitchen starts your tray.
-                  </p>
-                </aside>
-              </div>
+      <!-- Room 2: Floral Dining Room (moss-wash, typographic) -->
+      <section id="floral-dining-room" class="surface-moss band-space room-chapter" aria-labelledby="floral-room-title">
+        <div class="page-shell room-layout room-layout--typo">
+          <div class="room-copy-col">
+            <h2 id="floral-room-title" class="room-chapter-title">Floral Dining Room</h2>
+            <p class="room-chapter-summary">
+              Our main floor surrounds families, couples, and afternoon coffee tables with vibrant floral interiors and attentive service from the floor hosts. Bright and open by day, it shifts easily into dinner and live-event nights after dusk.
+            </p>
+            <div class="room-meta-prose">
+              <p class="room-meta-line"><strong>Seating fit:</strong> Flexible tables for two, four, and extended family groups looking for comfortable dining space.</p>
+              <p class="room-meta-line"><strong>Best hours to visit:</strong> Long coffee afternoons and family lunches by daylight, or live music and sports screenings on scheduled evenings.</p>
+              <p class="room-meta-line"><strong>Atmosphere:</strong> Welcoming botanical room with free Wi-Fi during quieter daytime hours and an upbeat social crowd on weekends.</p>
             </div>
-
-            <!-- Room 2: Floral Dining Room (typographic layout) -->
-            <div role="tabpanel" aria-labelledby="tab-floral" hidden>
-              <div class="room-panel-inner room-panel-inner--type">
-                <div class="room-details">
-                  <h2 class="room-title">Floral Dining Room</h2>
-                  <p class="room-summary">
-                    Our main dining floor frames family dinners, weekend catch-ups, and celebratory lunches under vibrant botanical installations with attentive table service from our floor hosts.
-                  </p>
-                  <div class="room-notes">
-                    <div class="room-note-item">
-                      <span class="room-note-label">Seating fit</span>
-                      <span class="room-note-value">Tables for two, four, and extended family groups.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Lighting</span>
-                      <span class="room-note-value">Bright and airy for lunch, shifting to soft overhead glow after dusk.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Entertainment</span>
-                      <span class="room-note-value">Hosts live music sessions and live sports screenings on scheduled evenings.</span>
-                    </div>
-                  </div>
-                  <div class="room-cta-row">
-                    <a class="btn-primary" href="reserve.html?space=floral-dining-room">Book this space</a>
-                  </div>
-                </div>
-
-                <aside class="room-typographic-plate" aria-label="Dining room note">
-                  <p class="plate-quote">Built for slow lunches and unhurried dinners with the whole table sharing plates.</p>
-                  <p class="plate-meta">
-                    Walk-ins are welcome daily. Reserve on WhatsApp for weekend evenings or match nights.
-                  </p>
-                </aside>
-              </div>
+            <div class="room-action-row">
+              <a class="btn-primary" href="reserve.html?space=floral-dining-room">Book this space</a>
+              <a class="editorial-link" href="menu.html">Read the kitchen menu</a>
             </div>
+          </div>
 
-            <!-- Room 3: PS5 & Board-Game Room (photo: ps5-games.jpg) -->
-            <div role="tabpanel" aria-labelledby="tab-ps5" hidden>
-              <div class="room-panel-inner room-panel-inner--photo">
-                <div class="room-details">
-                  <h2 class="room-title">PS5 &amp; Board-Game Room</h2>
-                  <p class="room-summary">
-                    A dedicated corner for friend groups who want more than dinner. Challenge each other on the PlayStation 5 console or spread out a board game while keeping orders coming from the kitchen.
-                  </p>
-                  <div class="room-notes">
-                    <div class="room-note-item">
-                      <span class="room-note-label">Seating fit</span>
-                      <span class="room-note-value">Comfortable for small squads and weekend hangout groups.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Atmosphere</span>
-                      <span class="room-note-value">Relaxed living-room pace with sofa seating and free Wi-Fi.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Sound &amp; pace</span>
-                      <span class="room-note-value">Lively and social. Advance WhatsApp booking recommended for peak weekend hours.</span>
-                    </div>
-                  </div>
-                  <div class="room-cta-row">
-                    <a class="btn-primary" href="reserve.html?space=ps5-games-room">Book this space</a>
-                  </div>
-                </div>
+          <aside class="room-statement-block" aria-label="Dining floor note">
+            <p class="room-statement-quote">Built for slow afternoons, family lunches, and tables crowded with plates made to share.</p>
+            <p class="room-statement-sub">
+              Walk-ins are welcome daily. Reserve on WhatsApp ahead of Friday to Sunday evenings or major live match nights.
+            </p>
+          </aside>
+        </div>
+      </section>
 
-                <figure class="photo-frame room-photo">
-                  <img
-                    src="ps5-games.jpg"
-                    alt="PlayStation 5 console and DualSense controller on a wooden shelf beside indoor foliage"
-                    width="1200"
-                    height="799"
-                  />
-                </figure>
-              </div>
+      <!-- Room 3: PS5 & Board-Game Room (silk-stone, photo: ps5-games.jpg) -->
+      <section id="ps5-games-room" class="surface-stone band-space room-chapter" aria-labelledby="ps5-room-title">
+        <div class="page-shell room-layout room-layout--asymmetric">
+          <div class="room-copy-col">
+            <h2 id="ps5-room-title" class="room-chapter-title">PS5 &amp; Board-Game Room</h2>
+            <p class="room-chapter-summary">
+              A dedicated console and tabletop hangout zone made for friend groups who want more than dinner. Take turns on the PlayStation 5 or pull out a board game while keeping UFO burgers, truffle fries, and chilled drinks flowing to the sofa.
+            </p>
+            <div class="room-meta-prose">
+              <p class="room-meta-line"><strong>Seating fit:</strong> Relaxed lounge seating suited for friend groups and weekend hangout squads.</p>
+              <p class="room-meta-line"><strong>Best hours to visit:</strong> Late afternoon through midnight on weekdays; reserve ahead for Friday to Sunday evening slots.</p>
+              <p class="room-meta-line"><strong>Atmosphere:</strong> Casual, lively, and living-room comfortable with free Wi-Fi and direct table service.</p>
             </div>
-
-            <!-- Room 4: Private Group Room (typographic layout) -->
-            <div role="tabpanel" aria-labelledby="tab-private" hidden>
-              <div class="room-panel-inner room-panel-inner--type">
-                <div class="room-details">
-                  <h2 class="room-title">Private Group Room</h2>
-                  <p class="room-summary">
-                    An enclosed setting tailored for 8–10 guests celebrating birthdays, reunions, or team dinners with dedicated attention from the floor team and uninterrupted conversation.
-                  </p>
-                  <div class="room-notes">
-                    <div class="room-note-item">
-                      <span class="room-note-label">Seating fit</span>
-                      <span class="room-note-value">Designed specifically for groups of 8–10 guests.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Atmosphere</span>
-                      <span class="room-note-value">Semi-secluded from the main dining floor while staying close to live music and service.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Booking note</span>
-                      <span class="room-note-value">Reserve ahead on WhatsApp so our hosts hold the table for your arrival window.</span>
-                    </div>
-                  </div>
-                  <div class="room-cta-row">
-                    <a class="btn-primary" href="reserve.html?space=private-group-room">Book this space</a>
-                  </div>
-                </div>
-
-                <aside class="room-typographic-plate" aria-label="Private group capacity note">
-                  <p class="plate-quote">8–10 seats gathered around one table for birthdays, family dinners, and quiet team nights.</p>
-                  <p class="plate-meta">
-                    Note that the venue sits on the first floor via staircase with no lift access.
-                  </p>
-                </aside>
-              </div>
+            <div class="room-action-row">
+              <a class="btn-primary" href="reserve.html?space=ps5-games-room">Book this space</a>
             </div>
+          </div>
 
-            <!-- Room 5: Shisha Lounge (photo: drinks-shisha.jpg) -->
-            <div role="tabpanel" aria-labelledby="tab-shisha" hidden>
-              <div class="room-panel-inner room-panel-inner--photo">
-                <div class="room-details">
-                  <h2 class="room-title">Shisha Lounge</h2>
-                  <p class="room-summary">
-                    Built for unhurried late evenings in Salt Lake Sector 1. Smooth shisha blends sit alongside cold Gondhoraj mojitos, zero-proof Moscow mules, and hot plates served until 12:30 AM on weeknights and 1:30 AM on weekends.
-                  </p>
-                  <div class="room-notes">
-                    <div class="room-note-item">
-                      <span class="room-note-label">Seating fit</span>
-                      <span class="room-note-value">Low-slung lounge seating for pairs and evening groups.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Hours</span>
-                      <span class="room-note-value tabular">Open until 12:30 AM Mon–Thu, and 1:30 AM Fri–Sun.</span>
-                    </div>
-                    <div class="room-note-item">
-                      <span class="room-note-label">Lighting &amp; sound</span>
-                      <span class="room-note-value">Dimmer candlelit mood with evening playlists and attentive charcoal service.</span>
-                    </div>
-                  </div>
-                  <div class="room-cta-row">
-                    <a class="btn-primary" href="reserve.html?space=shisha-lounge">Book this space</a>
-                  </div>
-                </div>
+          <figure class="photo-frame room-photo-large room-media-col">
+            <img
+              src="ps5-games.jpg"
+              alt="PlayStation 5 console and DualSense controller on a timber shelf beside indoor foliage"
+              width="1200"
+              height="799"
+            />
+          </figure>
+        </div>
+      </section>
 
-                <figure class="photo-frame room-photo">
-                  <img
-                    src="drinks-shisha.jpg"
-                    alt="Gondhoraj mojito, zero-proof Moscow mule in a copper mug, and a brass-and-glass shisha pipe on a dark green marble table"
-                    width="1152"
-                    height="864"
-                  />
-                </figure>
-              </div>
+      <!-- Room 4: Private Group Room (botanical-ink, typographic) -->
+      <section id="private-room" class="surface-ink band-space room-chapter" aria-labelledby="private-room-title">
+        <div class="page-shell room-layout room-layout--typo">
+          <div class="room-copy-col">
+            <h2 id="private-room-title" class="room-chapter-title">Private Group Room</h2>
+            <p class="room-chapter-summary">
+              Enclosed seating reserved for 8–10 guests. Built for Salt Lake birthdays, college reunions, and family dinners where you want to talk across the whole table without shouting over the rest of the room.
+            </p>
+            <div class="room-meta-prose">
+              <p class="room-meta-line"><strong>Seating fit:</strong> Tailored specifically for groups of 8–10 guests gathered around one table.</p>
+              <p class="room-meta-line"><strong>Best hours to visit:</strong> Evening dinners and weekend celebrations; open until 12:30 AM Mon–Thu and 1:30 AM Fri–Sun.</p>
+              <p class="room-meta-line"><strong>Atmosphere:</strong> Semi-secluded from the main dining floor with dedicated floor-host attention from starters to dessert.</p>
             </div>
+            <div class="room-action-row">
+              <a class="btn-primary" href="reserve.html?space=private-room">Reserve the private room</a>
+              <a class="editorial-link" href="tel:+91905199045">Call +91 90519 99045</a>
+            </div>
+          </div>
+
+          <aside class="room-statement-block" aria-label="Group room note">
+            <p class="room-statement-quote">Eight to ten seats tucked away from the main floor for birthdays, reunions, and long dinners.</p>
+            <p class="room-statement-sub">
+              Please note AD 76 is on the first floor via staircase with no lift or wheelchair access.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Room 5: Shisha Lounge (silk-stone, photo: drinks-shisha.jpg) -->
+      <section id="shisha-lounge" class="surface-stone band-space room-chapter" aria-labelledby="shisha-room-title">
+        <div class="page-shell room-layout room-layout--media-left">
+          <div class="room-copy-col">
+            <h2 id="shisha-room-title" class="room-chapter-title">Shisha Lounge</h2>
+            <p class="room-chapter-summary">
+              Low-slung sofa seating designed for unhurried nights past midnight. Pair smooth shisha blends with zero-proof Moscow mules, Gondhoraj mojitos, and hot shareable plates during live music and match screening nights.
+            </p>
+            <div class="room-meta-prose">
+              <p class="room-meta-line"><strong>Seating fit:</strong> Sofa corners suited for pairs, double dates, and late-night groups.</p>
+              <p class="room-meta-line"><strong>Best hours to visit:</strong> Evenings after 7:00 PM through closing—12:30 AM Mon–Thu and 1:30 AM Fri–Sun.</p>
+              <p class="room-meta-line"><strong>Atmosphere:</strong> Dimmer candlelit warmth with music, live sports screenings on scheduled nights, and attentive charcoal upkeep.</p>
+            </div>
+            <div class="room-action-row">
+              <a class="btn-primary" href="reserve.html?space=shisha-lounge">Book this space</a>
+            </div>
+          </div>
+
+          <figure class="photo-frame room-photo-large room-media-col">
+            <img
+              src="drinks-shisha.jpg"
+              alt="Gondhoraj mojito, zero-proof Moscow mule in a copper mug, and a brass-and-glass shisha pipe on a dark green marble table"
+              width="1152"
+              height="864"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Closing Band: Hosting a Group of 8–10? -->
+      <section class="surface-moss band-space-compact" aria-labelledby="hosting-heading">
+        <div class="page-shell hosting-grid">
+          <div class="hosting-copy">
+            <h2 id="hosting-heading" class="chapter-heading">Hosting a group of 8–10?</h2>
+            <p class="chapter-lead">
+              Message our floor team directly on WhatsApp to hold the Private Group Room or combine dinner with time in the PS5 &amp; Board-Game Room—booked straight with the café, with zero third-party platform fees.
+            </p>
+          </div>
+          <div class="hosting-actions">
+            <a class="btn-primary" href="reserve.html?space=private-room">Plan a group booking</a>
+            <a class="btn-secondary tabular" href="tel:+91905199045">Call +91 90519 99045</a>
           </div>
         </div>
       </section>

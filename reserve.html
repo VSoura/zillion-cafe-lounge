@@ -6,7 +6,7 @@
     <title>Reserve &amp; Visit | Zillion - Cafè &amp; Lounge</title>
     <meta
       name="description"
-      content="Book a table at Zillion - Cafè & Lounge on WhatsApp, check Salt Lake Sector 1 hours, parking, and first-floor staircase access details."
+      content="Reserve a table at Zillion - Cafè & Lounge on WhatsApp, read Salt Lake Sector 1 arrival and parking notes, and check guest FAQs before visiting AD 76."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,12 +22,12 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header site-header--dark">
+    <header class="site-header">
       <div class="page-shell header-bar">
         <a class="brand-mark" href="index.html">
           <img
             class="brand-logo"
-            src="logo-mark-gold.png"
+            src="logo-mark-brass.png"
             alt=""
             aria-hidden="true"
             width="173"
@@ -98,145 +98,241 @@
       </div>
     </dialog>
 
-    <main id="main-content" class="reserve-band">
-      <div class="page-shell reserve-grid">
-        <section class="visit-prose" aria-labelledby="visit-heading">
-          <h1 id="visit-heading" class="page-headline">Visit AD 76 &amp; reserve a table.</h1>
-
-          <p class="visit-text">
-            Find Zillion on the 1st Floor, AD 76, 1st Ave Rd, AD Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064.
+    <main id="main-content">
+      <!-- Chapter 1: Booking Header & Live IST Status -->
+      <section class="surface-stone page-intro">
+        <div class="page-shell">
+          <h1 class="page-headline">Reserve a table or walk in at AD 76.</h1>
+          <p class="page-lead">
+            Zillion welcomes both spontaneous walk-ins and advance WhatsApp reservations. For the Private Group Room (8–10 guests) or peak weekend hours in the PS5 room, sending a quick message ahead helps our floor hosts hold your space.
           </p>
+          <div class="reserve-intro-row">
+            <div class="status-line" data-live-status aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="tabular" data-status-text>Checking live hours in Kolkata</span>
+            </div>
+            <span class="tabular" style="color: var(--ink-muted); font-size: 0.9375rem;">
+              Direct line: <a class="editorial-link" href="tel:+91905199045">+91 90519 99045</a>
+            </span>
+          </div>
+        </div>
+      </section>
 
-          <div class="visit-hours-block">
-            <span class="tabular">Monday to Thursday: 12:00 PM to 12:30 AM</span>
-            <span class="tabular">Friday to Sunday: 12:00 PM to 1:30 AM</span>
+      <!-- Chapter 2: Primary WhatsApp Booking Slip (botanical-ink) -->
+      <section class="surface-ink band-space" aria-labelledby="slip-section-heading">
+        <div class="page-shell reserve-grid">
+          <div class="concierge-aside">
+            <h2 id="slip-section-heading" class="concierge-heading">Speak straight to the floor team.</h2>
+            <p class="concierge-text">
+              Bookings go directly to our Salt Lake Sector 1 desk on WhatsApp—no aggregator fees, no delayed email confirmations. Pick your date, time, and preferred room to generate a ready-to-send request.
+            </p>
+
+            <div class="concierge-hours">
+              <span class="tabular">Monday to Thursday: 12:00 PM to 12:30 AM</span>
+              <span class="tabular">Friday to Sunday: 12:00 PM to 1:30 AM</span>
+            </div>
+
+            <div class="concierge-links">
+              <a class="btn-inverse-outline tabular" href="tel:+91905199045">Call +91 90519 99045</a>
+              <a
+                class="btn-inverse-outline"
+                href="https://www.instagram.com/zillioncafe_lounge/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @zillioncafe_lounge
+              </a>
+            </div>
           </div>
 
-          <p class="visit-text">
-            Walk-ins are welcome every day and reservations are accepted for groups, the PS5 room, and late-night lounge tables. Valet parking and free street parking are available outside AD 76. Inside, we offer free Wi-Fi, accept cards and NFC payments, keep a gender-neutral restroom, and welcome both families and larger groups.
-          </p>
+          <section class="booking-slip" aria-labelledby="slip-title">
+            <div>
+              <h3 id="slip-title" class="slip-title">WhatsApp booking slip</h3>
+              <p class="slip-note">
+                Choose a time inside IST operating hours, including late-night slots past midnight.
+              </p>
+            </div>
 
-          <p class="visit-text">
-            Please note before arriving: the café sits on the first floor via a staircase, with no lift or wheelchair access.
-          </p>
+            <form id="booking-form" class="form-grid" novalidate>
+              <div class="field">
+                <label class="field-label" for="guest-name">Name</label>
+                <input
+                  class="field-input"
+                  id="guest-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Your full name"
+                  required
+                  data-error="name-error"
+                />
+                <span id="name-error" class="field-error">Enter a name for the reservation.</span>
+              </div>
 
-          <div class="visit-actions">
-            <a class="btn-inverse-outline tabular" href="tel:+91905199045">Call +91 90519 99045</a>
-            <a
-              class="btn-inverse-outline"
-              href="https://www.google.com/maps/search/?api=1&query=Zillion+Cafe+%26+Lounge+AD+76+Salt+Lake+Sector+1+Kolkata+700064"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Google Maps directions
-            </a>
+              <div class="form-row-space">
+                <div class="field">
+                  <label class="field-label" for="guest-count">Guests</label>
+                  <input
+                    class="field-input tabular"
+                    id="guest-count"
+                    name="guests"
+                    type="number"
+                    min="1"
+                    max="25"
+                    value="2"
+                    required
+                    data-error="guests-error"
+                  />
+                  <span id="guests-error" class="field-error">Enter between 1 and 25 guests.</span>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="booking-space">Preferred space</label>
+                  <select class="field-input" id="booking-space" name="space">
+                    <option value="no-preference">Best available table</option>
+                    <option value="live-sushi-bar">Live Sushi Bar</option>
+                    <option value="floral-dining-room">Floral Dining Room</option>
+                    <option value="ps5-games-room">PS5 &amp; Board-Game Room</option>
+                    <option value="private-room">Private Group Room (8–10 guests)</option>
+                    <option value="shisha-lounge">Shisha Lounge</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="field">
+                  <label class="field-label" for="booking-date">Date</label>
+                  <input
+                    class="field-input tabular"
+                    id="booking-date"
+                    name="date"
+                    type="date"
+                    required
+                    data-error="date-error"
+                  />
+                  <span id="date-error" class="field-error">Choose a date for your visit.</span>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="booking-time">Time (IST)</label>
+                  <input
+                    class="field-input tabular"
+                    id="booking-time"
+                    name="time"
+                    type="time"
+                    value="20:00"
+                    required
+                    data-error="time-error"
+                  />
+                  <span id="time-error" class="field-error">Select a time inside operating hours.</span>
+                </div>
+              </div>
+
+              <div id="hours-feedback" class="hours-feedback" aria-live="polite"></div>
+
+              <div>
+                <p class="field-hint">Message preview sent to +91 90519 99045:</p>
+                <div id="booking-preview" class="slip-preview" aria-label="WhatsApp message preview"></div>
+              </div>
+
+              <div class="slip-buttons">
+                <button type="submit" class="btn-primary">Open WhatsApp booking</button>
+                <button id="copy-booking" type="button" class="btn-inverse-outline">Copy booking message</button>
+              </div>
+              <p id="copy-status" class="copy-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <!-- Chapter 3: Finding AD 76 in Salt Lake Sector 1 (moss-wash) -->
+      <section class="surface-moss band-space" aria-labelledby="arrival-heading">
+        <div class="page-shell arrival-grid">
+          <div class="arrival-address-block">
+            <h2 id="arrival-heading" class="chapter-heading">Finding AD 76 in Salt Lake Sector 1.</h2>
+            <p class="arrival-address">
+              1st Floor, AD 76, 1st Ave Rd, AD Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064
+            </p>
+            <div>
+              <a
+                class="btn-secondary"
+                href="https://www.google.com/maps/search/?api=1&query=Zillion+Cafe+%26+Lounge+AD+76+Salt+Lake+Sector+1+Kolkata+700064"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps
+              </a>
+            </div>
           </div>
-        </section>
 
-        <section class="booking-slip" aria-labelledby="slip-title">
-          <div>
-            <h2 id="slip-title" class="slip-title">WhatsApp booking slip</h2>
-            <p class="slip-note">
-              Fill in your details to send a pre-filled request directly to our floor team on WhatsApp.
+          <div class="arrival-prose-col">
+            <p class="arrival-prose">
+              We are located inside AD Block on 1st Avenue Road in Salt Lake Sector 1. Guests arriving by car can hand off their keys to our valet outside AD 76, or use free street parking along the adjacent lane when visiting during off-peak hours.
+            </p>
+            <p class="arrival-prose">
+              An honest accessibility note before you plan the trip: Zillion occupies the first floor and is reached only via a staircase, with no lift or wheelchair access available.
+            </p>
+            <p class="arrival-prose">
+              Inside, you will find free Wi-Fi, a gender-neutral restroom, and welcoming seating for both families and late-night friend groups.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 4: Before You Visit (clean native <details> accordion) -->
+      <section class="surface-stone band-space" aria-labelledby="faq-heading">
+        <div class="page-shell">
+          <div class="faq-header">
+            <h2 id="faq-heading" class="chapter-heading">Before you visit.</h2>
+            <p class="chapter-lead">
+              Quick practical answers from the floor team before you head to AD 76.
             </p>
           </div>
 
-          <form id="booking-form" class="form-grid" novalidate>
-            <div class="field">
-              <label class="field-label" for="guest-name">Name</label>
-              <input
-                class="field-input"
-                id="guest-name"
-                name="name"
-                type="text"
-                autocomplete="name"
-                placeholder="Your full name"
-                required
-                data-error="name-error"
-              />
-              <span id="name-error" class="field-error">Enter a name for the reservation.</span>
-            </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-summary">Is the kitchen 100% vegetarian, and are there vegan options?</summary>
+              <p class="faq-answer">
+                Yes. The entire kitchen is 100% pure vegetarian, including the live sushi and dim sum bar, with a wide vegan-friendly selection such as Crunchy Veg Tempura Sushi, Chipotle Mushroom Dimsums, Mushroom Dimsums, Jhol Momo, Khow Suey, Gondhoraj Mojito, and zero-proof Moscow Mule. Ask our floor hosts if you have specific dietary requests.
+              </p>
+            </details>
 
-            <div class="form-row-space">
-              <div class="field">
-                <label class="field-label" for="guest-count">Guests</label>
-                <input
-                  class="field-input tabular"
-                  id="guest-count"
-                  name="guests"
-                  type="number"
-                  min="1"
-                  max="25"
-                  value="2"
-                  required
-                  data-error="guests-error"
-                />
-                <span id="guests-error" class="field-error">Enter between 1 and 25 guests.</span>
-              </div>
+            <details class="faq-item">
+              <summary class="faq-summary">How far ahead should we book the Private Room (8–10) or PS5 Room?</summary>
+              <p class="faq-answer">
+                Weekday afternoons are often open for walk-ins, but we recommend messaging on WhatsApp ahead of Friday to Sunday evenings, birthdays, or live sports nights so our floor hosts can hold the Private Group Room or PS5 &amp; Board-Game Room specifically for your arrival time.
+              </p>
+            </details>
 
-              <div class="field">
-                <label class="field-label" for="booking-space">Preferred space</label>
-                <select class="field-input" id="booking-space" name="space">
-                  <option value="no-preference">Best available table</option>
-                  <option value="live-sushi-bar">Live Sushi Bar</option>
-                  <option value="floral-dining-room">Floral Dining Room</option>
-                  <option value="ps5-games-room">PS5 &amp; Board-Game Room</option>
-                  <option value="private-group-room">Private Group Room (8–10 guests)</option>
-                  <option value="shisha-lounge">Shisha Lounge</option>
-                </select>
-              </div>
-            </div>
+            <details class="faq-item">
+              <summary class="faq-summary">How late do you stay open on weekdays vs. weekends?</summary>
+              <p class="faq-answer tabular">
+                We open at 12:00 PM every day. Monday through Thursday service runs until 12:30 AM past midnight, and Friday through Sunday stays open until 1:30 AM past midnight.
+              </p>
+            </details>
 
-            <div class="form-row-two">
-              <div class="field">
-                <label class="field-label" for="booking-date">Date</label>
-                <input
-                  class="field-input tabular"
-                  id="booking-date"
-                  name="date"
-                  type="date"
-                  required
-                  data-error="date-error"
-                />
-                <span id="date-error" class="field-error">Choose a date for your visit.</span>
-              </div>
+            <details class="faq-item">
+              <summary class="faq-summary">Do you accept cards, UPI/NFC, and offer Wi-Fi?</summary>
+              <p class="faq-answer">
+                We accept cards and contactless NFC payments, and provide free Wi-Fi throughout the café and lounge. If you prefer another local payment method, check with your floor host before settling the bill.
+              </p>
+            </details>
 
-              <div class="field">
-                <label class="field-label" for="booking-time">Time (IST)</label>
-                <input
-                  class="field-input tabular"
-                  id="booking-time"
-                  name="time"
-                  type="time"
-                  value="20:00"
-                  required
-                  data-error="time-error"
-                />
-                <span id="time-error" class="field-error">Select a time inside operating hours.</span>
-              </div>
-            </div>
-
-            <div id="hours-feedback" class="hours-feedback" aria-live="polite"></div>
-
-            <div>
-              <p class="field-hint">Message preview sent to +91 90519 99045:</p>
-              <div id="booking-preview" class="slip-preview" aria-label="WhatsApp message preview"></div>
-            </div>
-
-            <div class="slip-buttons">
-              <button type="submit" class="btn-primary">Open WhatsApp booking</button>
-              <button id="copy-booking" type="button" class="btn-inverse-outline">Copy booking message</button>
-            </div>
-            <p id="copy-status" class="copy-feedback" role="status" aria-live="polite"></p>
-          </form>
-        </section>
-      </div>
+            <details class="faq-item">
+              <summary class="faq-summary">Is valet parking available, and how is floor access?</summary>
+              <p class="faq-answer">
+                Yes, valet parking and free street parking are both available outside AD 76. The venue sits on the first floor via staircase with no lift or wheelchair access, so please keep that in mind when planning family or group visits.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer site-footer--dark">
+    <footer class="site-footer">
       <div class="page-shell footer-inner">
         <span class="footer-brand">
-          <img class="footer-logo" src="logo-mark-gold.png" alt="" aria-hidden="true" width="173" height="256" />
+          <img class="footer-logo" src="logo-mark-brass.png" alt="" aria-hidden="true" width="173" height="256" />
           <span class="tabular">Mon–Thu 12:00 PM to 12:30 AM, Fri–Sun 12:00 PM to 1:30 AM</span>
         </span>
         <div class="footer-links">

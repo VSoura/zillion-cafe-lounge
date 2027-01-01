@@ -6,7 +6,7 @@
     <title>Menu | Zillion - Cafè &amp; Lounge</title>
     <meta
       name="description"
-      content="Explore the 100% pure-vegetarian kitchen menu at Zillion - Cafè & Lounge: sushi, dim sum, small plates, mains, coffee, and zero-proof drinks."
+      content="Full pure-vegetarian kitchen and zero-proof bar menu at Zillion - Cafè & Lounge in Salt Lake Sector 1, Kolkata."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -99,15 +99,17 @@
     </dialog>
 
     <main id="main-content">
-      <section class="page-intro">
+      <!-- Kitchen Philosophy Intro -->
+      <section class="surface-stone page-intro">
         <div class="page-shell">
-          <h1 class="page-headline">Pure-vegetarian kitchen &amp; bar ledger.</h1>
+          <h1 class="page-headline">A pure-vegetarian kitchen built for sharing.</h1>
           <p class="page-lead">
-            A 100% pure-vegetarian kitchen with a wide vegan-friendly selection. Typical spend is around ₹1,000–₹1,100 for two; ask our floor hosts for the latest printed tariff at your table.
+            Every dish at Zillion comes out of a 100% pure-vegetarian kitchen anchored by a dedicated live sushi and dim sum bar, with a wide vegan-friendly selection across rolls, mains, and zero-proof pours. Typical spend is around ₹1,000–₹1,100 for two; ask our floor hosts for the latest printed tariff at your table.
           </p>
         </div>
       </section>
 
+      <!-- Sticky Category Filter Bar (defaults to All visible) -->
       <div class="menu-controls-band">
         <div class="page-shell menu-controls-inner">
           <div class="menu-tablist" role="tablist" aria-label="Menu categories" data-menu-tablist>
@@ -134,22 +136,26 @@
         </div>
       </div>
 
-      <section class="page-shell menu-ledger" aria-label="Menu items">
-        <!-- Empty state when category + vegan filter has no matches -->
-        <div class="menu-empty" data-menu-empty hidden>
-          <p class="menu-empty-title">No vegan-friendly dishes in this section.</p>
-          <p class="dish-desc">
-            Ask our floor hosts about dairy-free swaps on small plates, or return to the full kitchen ledger to browse all vegan-friendly options.
-          </p>
-          <button type="button" class="btn-secondary" data-menu-reset>Show all dishes</button>
+      <!-- Empty State -->
+      <section class="surface-stone menu-empty-band" data-menu-empty hidden>
+        <div class="page-shell">
+          <div class="menu-empty-box">
+            <p class="menu-empty-title">No vegan-friendly dishes in this section.</p>
+            <p class="dish-desc">
+              Ask our floor hosts about dairy-free swaps on small plates, or return to the full kitchen ledger to browse all vegan-friendly choices.
+            </p>
+            <button type="button" class="btn-secondary" data-menu-reset>Show all dishes</button>
+          </div>
         </div>
+      </section>
 
-        <!-- Band 1: Live Sushi & Dim Sum Bar -->
-        <section class="menu-group menu-group--with-photo" data-menu-group="sushi-dimsum">
+      <!-- Chapter 1: Live Sushi & Dim Sum Bar (silk-stone + sushi-counter.jpg) -->
+      <section id="sushi-dimsum" class="surface-stone band-space menu-chapter" data-menu-group="sushi-dimsum">
+        <div class="page-shell menu-chapter-grid menu-chapter-grid--photo-right">
           <div>
             <div class="menu-group-header">
               <h2 class="menu-group-title">Live Sushi &amp; Dim Sum Bar</h2>
-              <p class="menu-group-desc">Hand-rolled maki and steamed baskets prepared to order at the counter.</p>
+              <p class="menu-group-desc">Hand-rolled vegetarian maki and steamed dim sum baskets prepared fresh to order at the counter.</p>
             </div>
             <ul class="dish-list">
               <li class="dish-row" data-dish data-vegan="false">
@@ -157,121 +163,98 @@
                   <span class="dish-name">Avocado &amp; Cream Cheese Sushi</span>
                   <span class="dish-diet">Vegetarian</span>
                 </div>
-                <p class="dish-desc">Ripe avocado paired with cool cream cheese in seasoned sushi rice.</p>
+                <p class="dish-desc">Ripe avocado paired with cool cream cheese inside seasoned sushi rice. Balanced, creamy, and meant to share across the table.</p>
               </li>
               <li class="dish-row" data-dish data-vegan="true">
                 <div class="dish-row-top">
                   <span class="dish-name">Crunchy Veg Tempura Sushi</span>
                   <span class="dish-diet">Vegan-friendly</span>
                 </div>
-                <p class="dish-desc">Crisp tempura vegetables rolled tightly for contrast and crunch.</p>
+                <p class="dish-desc">Crisp tempura vegetables rolled tightly for snap and texture in every bite. A crisp counterpoint beside softer maki rolls.</p>
               </li>
               <li class="dish-row" data-dish data-vegan="true">
                 <div class="dish-row-top">
                   <span class="dish-name">Chipotle Mushroom Dimsums</span>
                   <span class="dish-diet">Vegan-friendly</span>
                 </div>
-                <p class="dish-desc">Steamed parcels filled with savoury mushrooms and smoky chipotle heat.</p>
+                <p class="dish-desc">Translucent steamed parcels filled with savoury mushrooms and gentle smoky chipotle warmth. Served hot straight from the bamboo steamer.</p>
               </li>
               <li class="dish-row" data-dish data-vegan="true">
                 <div class="dish-row-top">
                   <span class="dish-name">Mushroom Dimsums</span>
                   <span class="dish-diet">Vegan-friendly</span>
                 </div>
-                <p class="dish-desc">Delicate steamed dumplings stuffed with seasoned mixed mushrooms.</p>
+                <p class="dish-desc">Delicate steamed dumplings packed with seasoned mixed mushrooms. Clean, earthy flavour for starting lunch or dinner light.</p>
               </li>
               <li class="dish-row" data-dish data-vegan="true">
                 <div class="dish-row-top">
                   <span class="dish-name">Jhol Momo</span>
                   <span class="dish-diet">Vegan-friendly</span>
                 </div>
-                <p class="dish-desc">Steamed dumplings served warm in a spiced, tangy broth.</p>
+                <p class="dish-desc">Steamed dumplings resting in a warm, spiced, and tangy broth. Best eaten fresh off the spoon on cooler evenings.</p>
               </li>
             </ul>
           </div>
 
-          <figure class="photo-frame menu-photo">
+          <figure class="photo-frame menu-photo-sushi">
             <img
               src="sushi-counter.jpg"
               alt="Vegetarian avocado and cream cheese sushi rolls lifted by wooden chopsticks with pickled ginger and wasabi"
               width="1080"
               height="1360"
-              loading="lazy"
             />
           </figure>
-        </section>
+        </div>
+      </section>
 
-        <!-- Band 2: Small Plates & Crowd Favourites -->
-        <section class="menu-group" data-menu-group="small-plates">
-          <div class="menu-group-header">
-            <h2 class="menu-group-title">Small Plates &amp; Crowd Favourites</h2>
-            <p class="menu-group-desc">Warm, shareable plates designed for groups, match nights, and the PS5 room.</p>
-          </div>
-          <ul class="dish-list">
-            <li class="dish-row" data-dish data-vegan="false">
-              <div class="dish-row-top">
-                <span class="dish-name">UFO Burger</span>
-                <span class="dish-diet">Vegetarian</span>
-              </div>
-              <p class="dish-desc">A sealed, pressed vegetarian burger served hot off the grill for easy sharing.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="false">
-              <div class="dish-row-top">
-                <span class="dish-name">Truffle &amp; Cream Cheese Fries</span>
-                <span class="dish-diet">Vegetarian</span>
-              </div>
-              <p class="dish-desc">Crisp fries finished with aromatic truffle notes and rich cream cheese.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="false">
-              <div class="dish-row-top">
-                <span class="dish-name">Charcoal Dahi Kabab</span>
-                <span class="dish-diet">Vegetarian</span>
-              </div>
-              <p class="dish-desc">Soft hung-curd kababs delicately spiced with gentle smoky character.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="false">
-              <div class="dish-row-top">
-                <span class="dish-name">Cheese Fondue Platter</span>
-                <span class="dish-diet">Vegetarian</span>
-              </div>
-              <p class="dish-desc">Warm molten cheese served at the centre of the table with dippers.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="false">
-              <div class="dish-row-top">
-                <span class="dish-name">Tandoori Cheese Chilli Mushroom</span>
-                <span class="dish-diet">Vegetarian</span>
-              </div>
-              <p class="dish-desc">Char-kissed mushrooms tossed with chilli heat and melted cheese.</p>
-            </li>
-          </ul>
-        </section>
-
-        <!-- Band 3: Mains (paired with signature-food.jpg) -->
-        <section class="menu-group menu-group--with-photo" data-menu-group="mains">
+      <!-- Chapter 2: Small Plates & Shareables (silk-stone w/ rule + signature-food.jpg flipped) -->
+      <section id="small-plates" class="surface-stone band-space menu-chapter menu-chapter-rule" data-menu-group="small-plates">
+        <div class="page-shell menu-chapter-grid menu-chapter-grid--photo-left">
           <div>
             <div class="menu-group-header">
-              <h2 class="menu-group-title">Mains</h2>
-              <p class="menu-group-desc">Comfort bowls and richly spiced plates for the main course.</p>
+              <h2 class="menu-group-title">Small Plates &amp; Shareables</h2>
+              <p class="menu-group-desc">Warm, rich comfort plates built for friend groups, live match nights, and the PS5 room.</p>
             </div>
             <ul class="dish-list">
-              <li class="dish-row" data-dish data-vegan="true">
+              <li class="dish-row" data-dish data-vegan="false">
                 <div class="dish-row-top">
-                  <span class="dish-name">Khow Suey</span>
-                  <span class="dish-diet">Vegan-friendly</span>
+                  <span class="dish-name">UFO Burger</span>
+                  <span class="dish-diet">Vegetarian</span>
                 </div>
-                <p class="dish-desc">Aromatic coconut noodle soup layered with vegetables and crisp garnishes.</p>
+                <p class="dish-desc">A sealed, pressed vegetarian burger toasted hot on the grill so the filling stays intact. Easy to hold between PS5 rounds or conversations.</p>
               </li>
               <li class="dish-row" data-dish data-vegan="false">
                 <div class="dish-row-top">
-                  <span class="dish-name">Hyderabadi Ghee Roast Soya Chaap</span>
+                  <span class="dish-name">Truffle &amp; Cream Cheese Fries</span>
                   <span class="dish-diet">Vegetarian</span>
                 </div>
-                <p class="dish-desc">Tender soya chaap slow-tossed in a bold, aromatic ghee roast masala.</p>
+                <p class="dish-desc">Crisp golden fries lifted with aromatic truffle notes and rich cream cheese. One of the first plates groups order for the centre of the table.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="false">
+                <div class="dish-row-top">
+                  <span class="dish-name">Charcoal Dahi Kabab</span>
+                  <span class="dish-diet">Vegetarian</span>
+                </div>
+                <p class="dish-desc">Soft hung-curd kababs lightly spiced and finished with subtle smoky character. Crisp outside, tender within, and gentle on heat.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="false">
+                <div class="dish-row-top">
+                  <span class="dish-name">Cheese Fondue Platter</span>
+                  <span class="dish-diet">Vegetarian</span>
+                </div>
+                <p class="dish-desc">Warm molten cheese brought to the table with dippers ready to pass around. Made for unhurried nights and bigger groups.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="false">
+                <div class="dish-row-top">
+                  <span class="dish-name">Tandoori Cheese Chilli Mushroom</span>
+                  <span class="dish-diet">Vegetarian</span>
+                </div>
+                <p class="dish-desc">Char-kissed mushrooms tossed with chilli warmth and melted cheese. Bold, savoury, and built to pair with a cold citrus cooler.</p>
               </li>
             </ul>
           </div>
 
-          <figure class="photo-frame menu-photo--food">
+          <figure class="photo-frame menu-photo-food menu-photo-col">
             <img
               src="signature-food.jpg"
               alt="Vegetarian Asian noodle bowl with bok choy, crushed peanuts, fresh cilantro, chilli flakes, and wooden chopsticks"
@@ -280,44 +263,104 @@
               loading="lazy"
             />
           </figure>
-        </section>
-
-        <!-- Band 4: Coffee & Zero-Proof Bar -->
-        <section class="menu-group" data-menu-group="drinks">
-          <div class="menu-group-header">
-            <h2 class="menu-group-title">Coffee &amp; Zero-Proof Bar</h2>
-            <p class="menu-group-desc">Fresh citrus coolers, zero-proof classics, and craft coffees brewed all day.</p>
-          </div>
-          <ul class="dish-list">
-            <li class="dish-row" data-dish data-vegan="true">
-              <div class="dish-row-top">
-                <span class="dish-name">Gondhoraj Mojito</span>
-                <span class="dish-diet">Vegan-friendly</span>
-              </div>
-              <p class="dish-desc">Aromatic Bengal Gondhoraj lime muddled with cool mint and fizz.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="true">
-              <div class="dish-row-top">
-                <span class="dish-name">Moscow Mule (zero-proof)</span>
-                <span class="dish-diet">Vegan-friendly</span>
-              </div>
-              <p class="dish-desc">Chilled ginger spice and bright lime served without alcohol.</p>
-            </li>
-            <li class="dish-row" data-dish data-vegan="true">
-              <div class="dish-row-top">
-                <span class="dish-name">Craft Coffees</span>
-                <span class="dish-diet">Vegan options</span>
-              </div>
-              <p class="dish-desc">Hot and iced espresso-based pours brewed fresh; ask for plant-based choices.</p>
-            </li>
-          </ul>
-        </section>
+        </div>
       </section>
 
-      <section class="menu-bottom-bar" aria-label="Book a table">
-        <div class="page-shell menu-bottom-inner">
-          <span class="menu-bottom-copy">Save a table for dinner</span>
-          <a class="btn-primary" href="reserve.html">Reserve via WhatsApp</a>
+      <!-- Chapter 3: Mains (moss-wash full-bleed chapter) -->
+      <section id="mains" class="surface-moss band-space menu-chapter" data-menu-group="mains">
+        <div class="page-shell">
+          <div class="dish-list--wide">
+            <div class="menu-group-header">
+              <h2 class="menu-group-title">Mains</h2>
+              <p class="menu-group-desc">Hearty comforting bowls and slow-tossed spice plates for the main course.</p>
+            </div>
+            <ul class="dish-list">
+              <li class="dish-row" data-dish data-vegan="true">
+                <div class="dish-row-top">
+                  <span class="dish-name">Khow Suey</span>
+                  <span class="dish-diet">Vegan-friendly</span>
+                </div>
+                <p class="dish-desc">Aromatic coconut-curry noodle soup layered with vegetables and crisp garnishes served on the side. Warm, restorative, and easily customised at the table.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="false">
+                <div class="dish-row-top">
+                  <span class="dish-name">Hyderabadi Ghee Roast Soya Chaap</span>
+                  <span class="dish-diet">Vegetarian</span>
+                </div>
+                <p class="dish-desc">Tender soya chaap slow-tossed in a bold, aromatic ghee roast masala. Richly spiced and deeply satisfying for dinner.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 4: Coffee & Zero-Proof Bar (silk-stone) -->
+      <section id="drinks" class="surface-stone band-space menu-chapter" data-menu-group="drinks">
+        <div class="page-shell">
+          <div class="dish-list--wide">
+            <div class="menu-group-header">
+              <h2 class="menu-group-title">Coffee &amp; Zero-Proof Bar</h2>
+              <p class="menu-group-desc">Fresh citrus coolers, zero-proof classics, and craft coffees brewed from noon through late night.</p>
+            </div>
+            <ul class="dish-list">
+              <li class="dish-row" data-dish data-vegan="true">
+                <div class="dish-row-top">
+                  <span class="dish-name">Gondhoraj Mojito</span>
+                  <span class="dish-diet">Vegan-friendly</span>
+                </div>
+                <p class="dish-desc">Aromatic Bengal Gondhoraj lime muddled with cool mint and bright fizz. Crisp, fragrant, and built for warm Kolkata afternoons.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="true">
+                <div class="dish-row-top">
+                  <span class="dish-name">Moscow Mule (zero-proof)</span>
+                  <span class="dish-diet">Vegan-friendly</span>
+                </div>
+                <p class="dish-desc">Chilled ginger bite sharpened with fresh lime, served completely alcohol-free alongside shisha or spicy small plates.</p>
+              </li>
+              <li class="dish-row" data-dish data-vegan="true">
+                <div class="dish-row-top">
+                  <span class="dish-name">Craft Coffees</span>
+                  <span class="dish-diet">Vegan options available</span>
+                </div>
+                <p class="dish-desc">Freshly brewed hot and iced espresso pours for midday work sessions and slow conversations. Ask your host for plant-based choices.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Band: Table Pairing & Group Order Guide (deep botanical-ink) -->
+      <section class="surface-ink band-space" aria-labelledby="pairing-heading">
+        <div class="page-shell">
+          <div class="pairing-header">
+            <h2 id="pairing-heading" class="chapter-heading">How tables order here.</h2>
+            <p class="chapter-lead">
+              Three practical ways to pace the menu depending on your company and the hour.
+            </p>
+          </div>
+
+          <ul class="pairing-list">
+            <li class="pairing-row">
+              <h3 class="pairing-title">Afternoon coffee &amp; light bites</h3>
+              <p class="pairing-copy">
+                Start with Craft Coffees or a Gondhoraj Mojito beside Mushroom Dimsums or Truffle &amp; Cream Cheese Fries while using free Wi-Fi in the Floral Dining Room.
+              </p>
+            </li>
+            <li class="pairing-row">
+              <h3 class="pairing-title">Sushi &amp; small plates for two</h3>
+              <p class="pairing-copy">
+                Share one tray of Avocado &amp; Cream Cheese Sushi or Crunchy Veg Tempura Sushi, add Jhol Momo and Charcoal Dahi Kabab, then close with Khow Suey or two zero-proof Moscow Mules.
+              </p>
+            </li>
+            <li class="pairing-row">
+              <h3 class="pairing-title">Full table spread for 6–10</h3>
+              <p class="pairing-copy">
+                Anchor the Private Group Room with the Cheese Fondue Platter, UFO Burgers, Tandoori Cheese Chilli Mushroom, Chipotle Mushroom Dimsums, and Hyderabadi Ghee Roast Soya Chaap alongside mixed rolls from the sushi bar.
+              </p>
+            </li>
+          </ul>
+
+          <a class="btn-primary" href="reserve.html">Book a dinner table</a>
         </div>
       </section>
     </main>

@@ -16,6 +16,7 @@
   --rule-light: rgba(22, 38, 33, 0.16);
   --rule-strong: rgba(22, 38, 33, 0.28);
   --rule-dark: rgba(243, 245, 241, 0.22);
+  --rule-dark-strong: rgba(243, 245, 241, 0.36);
   --hibiscus-hover: #8d293a;
 
   /* Typography */
@@ -25,7 +26,10 @@
   /* Layout rhythm */
   --container-max: 76rem;
   --gutter: clamp(1.25rem, 4vw, 3rem);
-  --header-height: 4.5rem;
+  --header-height: 4.75rem;
+  --subnav-height: 3.35rem;
+  --band-pad: clamp(3.75rem, 6vw, 5.25rem);
+  --band-pad-compact: clamp(2.75rem, 4.5vw, 3.75rem);
 }
 
 /* --------------------------------------------------------------------------
@@ -87,8 +91,8 @@ h3,
 h4 {
   font-family: var(--font-display);
   font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.022em;
+  line-height: 1.06;
+  letter-spacing: -0.024em;
   margin: 0;
   text-wrap: balance;
 }
@@ -147,6 +151,32 @@ main {
   flex: 1 0 auto;
 }
 
+/* Full-bleed chapter surfaces */
+.surface-stone {
+  background-color: var(--silk-stone);
+  color: var(--botanical-ink);
+}
+
+.surface-moss {
+  background-color: var(--moss-wash);
+  color: var(--botanical-ink);
+  border-top: 1px solid var(--rule-light);
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.surface-ink {
+  background-color: var(--botanical-ink);
+  color: var(--silk-stone);
+}
+
+.band-space {
+  padding-block: var(--band-pad);
+}
+
+.band-space-compact {
+  padding-block: var(--band-pad-compact);
+}
+
 /* --------------------------------------------------------------------------
    3. Shared Sticky Header & Mobile Drawer
    -------------------------------------------------------------------------- */
@@ -156,12 +186,6 @@ main {
   z-index: 40;
   background-color: var(--silk-stone);
   border-bottom: 1px solid var(--rule-light);
-}
-
-.site-header--dark {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
-  border-bottom-color: var(--rule-dark);
 }
 
 .header-bar {
@@ -210,10 +234,6 @@ main {
   margin-top: 0.15rem;
 }
 
-.site-header--dark .brand-subtitle {
-  color: var(--ink-inverse-muted);
-}
-
 .desktop-nav {
   display: none;
   align-items: center;
@@ -229,19 +249,8 @@ main {
   color: var(--botanical-ink);
 }
 
-.site-header--dark .nav-link {
-  color: var(--silk-stone);
-}
-
 .nav-link:hover {
   color: var(--hibiscus-stain);
-}
-
-.site-header--dark .nav-link:hover {
-  color: var(--silk-stone);
-  text-decoration: underline;
-  text-underline-offset: 0.45rem;
-  text-decoration-color: var(--rule-dark);
 }
 
 .nav-link[aria-current='page']::after {
@@ -255,7 +264,7 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.6rem 1.1rem;
+  padding: 0.62rem 1.15rem;
   background-color: var(--hibiscus-stain);
   color: #ffffff;
   text-decoration: none;
@@ -272,9 +281,9 @@ main {
 }
 
 .nav-cta[aria-current='page'] {
-  background-color: var(--silk-stone);
-  color: var(--botanical-ink);
-  border-color: var(--silk-stone);
+  background-color: var(--botanical-ink);
+  color: var(--silk-stone);
+  border-color: var(--botanical-ink);
 }
 
 .menu-toggle {
@@ -288,11 +297,6 @@ main {
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
-}
-
-.site-header--dark .menu-toggle {
-  border-color: var(--rule-dark);
-  color: var(--silk-stone);
 }
 
 .menu-toggle-icon {
@@ -464,13 +468,13 @@ main {
 }
 
 /* --------------------------------------------------------------------------
-   4. Shared Buttons & Status Indicator
+   4. Shared Buttons, Links, Status & Media
    -------------------------------------------------------------------------- */
 .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.85rem 1.4rem;
+  padding: 0.88rem 1.45rem;
   background-color: var(--hibiscus-stain);
   color: #ffffff;
   border: 1px solid var(--hibiscus-stain);
@@ -491,7 +495,7 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.85rem 1.35rem;
+  padding: 0.88rem 1.38rem;
   background-color: transparent;
   color: var(--botanical-ink);
   border: 1px solid var(--rule-strong);
@@ -512,10 +516,10 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.85rem 1.35rem;
+  padding: 0.88rem 1.38rem;
   background-color: transparent;
   color: var(--silk-stone);
-  border: 1px solid var(--rule-dark);
+  border: 1px solid var(--rule-dark-strong);
   border-radius: 2px;
   text-decoration: none;
   font-size: 0.9375rem;
@@ -527,6 +531,29 @@ main {
 .btn-inverse-outline:hover {
   background-color: rgba(243, 245, 241, 0.08);
   border-color: var(--silk-stone);
+}
+
+.editorial-link {
+  display: inline-block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.35rem;
+  text-decoration-color: var(--hibiscus-stain);
+  text-decoration-thickness: 1.5px;
+}
+
+.editorial-link:hover {
+  color: var(--hibiscus-stain);
+}
+
+.surface-ink .editorial-link {
+  color: var(--silk-stone);
+  text-decoration-color: var(--brass-dusk);
+}
+
+.surface-ink .editorial-link:hover {
+  text-decoration-color: var(--silk-stone);
 }
 
 .status-line {
@@ -563,317 +590,563 @@ main {
   object-fit: cover;
 }
 
-.photo-caption {
-  margin-top: 0.65rem;
-  font-size: 0.875rem;
+.chapter-heading {
+  font-size: clamp(1.95rem, 4vw, 3.05rem);
+  line-height: 1.07;
+  max-width: 19ch;
+}
+
+.chapter-lead {
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  line-height: 1.65;
   color: var(--ink-muted);
+  max-width: 58ch;
+}
+
+.surface-ink .chapter-lead {
+  color: var(--ink-inverse-muted);
 }
 
 /* --------------------------------------------------------------------------
    5. Page 1: Home (index.html)
    -------------------------------------------------------------------------- */
 .hero-band {
-  padding-block: clamp(2.25rem, 6vw, 4.75rem) clamp(2.5rem, 5vw, 4.25rem);
+  padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(3.5rem, 6vw, 5.25rem);
 }
 
 .hero-grid {
   display: grid;
-  gap: clamp(1.75rem, 4vw, 3.5rem);
-  align-items: end;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
 }
 
 @media (min-width: 900px) {
   .hero-grid {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+    min-height: calc(100svh - var(--header-height) - 6.5rem);
   }
 }
 
 .hero-copy {
   display: grid;
-  gap: 1.35rem;
+  gap: 1.45rem;
   align-content: start;
 }
 
 .hero-headline {
-  font-size: clamp(2.2rem, 5.4vw, 4rem);
-  line-height: 1.04;
+  font-size: clamp(2.3rem, 5.6vw, 4.15rem);
+  line-height: 1.03;
   letter-spacing: -0.028em;
 }
 
 .hero-lead {
-  font-size: clamp(1.03rem, 1.4vw, 1.15rem);
-  line-height: 1.6;
+  font-size: clamp(1.03rem, 1.4vw, 1.16rem);
+  line-height: 1.62;
   color: var(--ink-muted);
-  max-width: 48ch;
+  max-width: 46ch;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  padding-top: 0.25rem;
+  padding-top: 0.35rem;
 }
 
 .hero-media {
+  width: 100%;
   aspect-ratio: 4 / 3;
 }
 
-.index-band {
-  background-color: var(--moss-wash);
-  border-top: 1px solid var(--rule-light);
-  border-bottom: 1px solid var(--rule-light);
-  padding-block: clamp(2.25rem, 5vw, 3.75rem);
-}
-
-.editorial-index {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--rule-strong);
-}
-
-.editorial-index-row {
-  border-bottom: 1px solid var(--rule-strong);
-}
-
-.editorial-index-link {
-  display: grid;
-  gap: 0.5rem;
-  padding-block: clamp(1.35rem, 3vw, 2rem);
-  text-decoration: none;
-  transition: padding-inline-start 160ms ease;
-}
-
-@media (min-width: 720px) {
-  .editorial-index-link {
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto;
-    align-items: baseline;
-    gap: 1.5rem;
+@media (min-width: 900px) {
+  .hero-media {
+    height: clamp(32rem, 70vh, 42rem);
+    min-height: 70vh;
+    aspect-ratio: auto;
   }
 }
 
-.editorial-index-link:hover .editorial-index-title {
-  color: var(--hibiscus-stain);
+/* Chapter 2: Daylight to Late Night */
+.daylight-grid {
+  display: grid;
+  gap: clamp(2.75rem, 5.5vw, 5rem);
+  align-items: center;
 }
 
-.editorial-index-title {
+@media (min-width: 900px) {
+  .daylight-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+}
+
+.daylight-prose {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.time-split-graphic {
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  padding-block: clamp(2rem, 4vw, 3rem);
+  display: grid;
+  gap: 1.6rem;
+}
+
+.time-split-ends {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.time-figure {
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--botanical-ink);
+}
+
+.time-axis {
+  position: relative;
+  height: 1px;
+  background-color: var(--rule-strong);
+}
+
+.time-axis-fill {
+  position: absolute;
+  inset: -1px 0 auto 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--brass-dusk) 0%,
+    var(--hibiscus-stain) 68%,
+    var(--botanical-ink) 100%
+  );
+}
+
+.time-split-notes {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 560px) {
+  .time-split-notes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+}
+
+.time-phase-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.time-phase-copy {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+/* Chapter 3: House Highlights 2x2 Ledger */
+.highlights-header {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.highlights-ledger {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  border-top: 1px solid var(--rule-strong);
+}
+
+@media (min-width: 780px) {
+  .highlights-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.highlight-item {
+  border-bottom: 1px solid var(--rule-strong);
+  padding-block: clamp(1.85rem, 3.5vw, 2.75rem);
+}
+
+@media (min-width: 780px) {
+  .highlight-item:nth-child(odd) {
+    padding-inline-end: clamp(2rem, 4vw, 3.75rem);
+    border-right: 1px solid var(--rule-strong);
+  }
+
+  .highlight-item:nth-child(even) {
+    padding-inline-start: clamp(2rem, 4vw, 3.75rem);
+  }
+}
+
+.highlight-link {
+  display: grid;
+  gap: 0.75rem;
+  text-decoration: none;
+  height: 100%;
+  align-content: start;
+}
+
+.highlight-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
   font-weight: 500;
   line-height: 1.15;
   transition: color 140ms ease;
 }
 
-.editorial-index-note {
+.highlight-link:hover .highlight-title {
+  color: var(--hibiscus-stain);
+}
+
+.highlight-copy {
   font-size: 0.96875rem;
+  line-height: 1.6;
   color: var(--ink-muted);
   max-width: 44ch;
 }
 
-.editorial-index-action {
+.highlight-cta {
+  margin-top: 0.35rem;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--botanical-ink);
   text-decoration: underline;
-  text-underline-offset: 0.3rem;
+  text-underline-offset: 0.32rem;
   text-decoration-color: var(--hibiscus-stain);
+  text-decoration-thickness: 1.5px;
+}
+
+/* Chapter 4: AD 76 Room Index (deep botanical-ink) */
+.room-index-header {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.room-index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule-dark-strong);
+}
+
+.room-index-row {
+  border-bottom: 1px solid var(--rule-dark-strong);
+}
+
+.room-index-link {
+  display: grid;
+  gap: 0.55rem;
+  padding-block: clamp(1.5rem, 3vw, 2.2rem);
+  text-decoration: none;
+}
+
+@media (min-width: 760px) {
+  .room-index-link {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 1.75rem;
+  }
+}
+
+.room-index-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--silk-stone);
+  transition: color 140ms ease;
+}
+
+.room-index-link:hover .room-index-name {
+  color: #e6cfa4;
+}
+
+.room-index-desc {
+  font-size: 0.96875rem;
+  line-height: 1.55;
+  color: var(--ink-inverse-muted);
+  max-width: 44ch;
+}
+
+.room-index-action {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--silk-stone);
+  text-decoration: underline;
+  text-underline-offset: 0.35rem;
+  text-decoration-color: var(--brass-dusk);
+  white-space: nowrap;
+}
+
+/* Chapter 5: Direct Visit & Booking Band */
+.visit-strip-grid {
+  display: grid;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .visit-strip-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: end;
+  }
+}
+
+.visit-strip-prose {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.visit-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
 }
 
 /* --------------------------------------------------------------------------
    6. Shared Inner Page Intro Band
    -------------------------------------------------------------------------- */
 .page-intro {
-  padding-block: clamp(2.25rem, 5vw, 3.75rem) clamp(1.5rem, 3.5vw, 2.5rem);
+  padding-block: clamp(3.5rem, 6.5vw, 5.75rem) clamp(2.5rem, 4.5vw, 3.75rem);
   border-bottom: 1px solid var(--rule-light);
-}
-
-.page-intro--dark {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
-  border-bottom-color: var(--rule-dark);
 }
 
 .page-headline {
-  font-size: clamp(2.1rem, 4.8vw, 3.5rem);
-  line-height: 1.05;
+  font-size: clamp(2.2rem, 5vw, 3.75rem);
+  line-height: 1.04;
   letter-spacing: -0.026em;
-  max-width: 18ch;
+  max-width: 17ch;
 }
 
 .page-lead {
-  margin-top: 1rem;
-  font-size: clamp(1rem, 1.3vw, 1.125rem);
-  line-height: 1.6;
+  margin-top: 1.15rem;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  line-height: 1.62;
   color: var(--ink-muted);
-  max-width: 58ch;
-}
-
-.page-intro--dark .page-lead {
-  color: var(--ink-inverse-muted);
+  max-width: 60ch;
 }
 
 /* --------------------------------------------------------------------------
-   7. Page 2: Spaces Explorer (spaces.html)
+   7. Page 2: Spaces Walkthrough (spaces.html)
    -------------------------------------------------------------------------- */
-.spaces-band {
-  padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3rem, 6vw, 4.75rem);
+.jump-nav-band {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 25;
+  background-color: var(--silk-stone);
+  border-bottom: 1px solid var(--rule-light);
 }
 
-.tablist-bar {
+.jump-nav-list {
   display: flex;
-  gap: clamp(1rem, 2.6vw, 2rem);
+  gap: clamp(1.1rem, 2.8vw, 2.25rem);
   overflow-x: auto;
   scrollbar-width: none;
-  border-bottom: 1px solid var(--rule-light);
-  padding-bottom: 0;
-  scroll-snap-type: inline proximity;
+  min-height: var(--subnav-height);
+  align-items: stretch;
 }
 
-.tablist-bar::-webkit-scrollbar {
+.jump-nav-list::-webkit-scrollbar {
   display: none;
 }
 
-.room-tab {
+.jump-link {
   position: relative;
   flex: none;
-  background: transparent;
-  border: 0;
-  padding: 0.9rem 0.1rem 1rem;
-  font-family: var(--font-body);
-  font-size: 0.96875rem;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--ink-muted);
-  cursor: pointer;
   white-space: nowrap;
-  scroll-snap-align: start;
 }
 
-.room-tab:hover {
+.jump-link:hover {
   color: var(--botanical-ink);
 }
 
-.room-tab[aria-selected='true'] {
+.jump-link.is-active {
   color: var(--botanical-ink);
 }
 
-.room-tab[aria-selected='true']::after {
+.jump-link.is-active::after {
   content: '';
   position: absolute;
   inset: auto 0 -1px;
   border-bottom: 2px solid var(--hibiscus-stain);
 }
 
-.room-panels {
-  padding-top: clamp(2rem, 4vw, 3rem);
+.room-chapter {
+  scroll-margin-top: calc(var(--header-height) + var(--subnav-height) + 0.5rem);
 }
 
-.room-panel-inner {
+.room-layout {
   display: grid;
-  gap: clamp(1.75rem, 4vw, 3.25rem);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
 }
 
-@media (min-width: 860px) {
-  .room-panel-inner--photo {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    align-items: start;
+@media (min-width: 880px) {
+  .room-layout--asymmetric {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
   }
 
-  .room-panel-inner--type {
+  .room-layout--media-left {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    align-items: center;
+  }
+
+  .room-layout--media-left .room-media-col {
+    order: -1;
+  }
+
+  .room-layout--typo {
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: start;
   }
 }
 
-.room-details {
+.room-copy-col {
   display: grid;
-  gap: 1.25rem;
+  gap: 1.35rem;
   align-content: start;
 }
 
-.room-title {
-  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+.room-chapter-title {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.06;
 }
 
-.room-summary {
-  font-size: 1.03rem;
+.room-chapter-summary {
+  font-size: 1.04rem;
   line-height: 1.65;
   color: var(--ink-muted);
   max-width: 56ch;
 }
 
-.room-notes {
+.surface-ink .room-chapter-summary {
+  color: var(--ink-inverse-muted);
+}
+
+.room-meta-prose {
+  display: grid;
+  gap: 0.95rem;
   border-top: 1px solid var(--rule-light);
-  padding-top: 1.25rem;
-  display: grid;
-  gap: 0.9rem;
+  padding-top: 1.35rem;
 }
 
-.room-note-item {
-  display: grid;
-  gap: 0.2rem;
+.surface-ink .room-meta-prose {
+  border-top-color: var(--rule-dark);
 }
 
-@media (min-width: 540px) {
-  .room-note-item {
-    grid-template-columns: 8.5rem minmax(0, 1fr);
-    gap: 1rem;
-  }
-}
-
-.room-note-label {
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--botanical-ink);
-}
-
-.room-note-value {
-  font-size: 0.9375rem;
+.room-meta-line {
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--ink-muted);
+  max-width: 56ch;
 }
 
-.room-photo {
-  aspect-ratio: 4 / 3;
-}
-
-.room-typographic-plate {
-  background-color: var(--moss-wash);
-  border-top: 2px solid var(--botanical-ink);
-  padding: clamp(1.5rem, 3.5vw, 2.5rem);
-  display: grid;
-  gap: 1.15rem;
-}
-
-.plate-quote {
-  font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
-  line-height: 1.25;
+.room-meta-line strong {
   color: var(--botanical-ink);
-  max-width: 26ch;
+  font-weight: 600;
 }
 
-.plate-meta {
-  font-size: 0.9375rem;
+.surface-ink .room-meta-line {
+  color: var(--ink-inverse-muted);
+}
+
+.surface-ink .room-meta-line strong {
+  color: var(--silk-stone);
+}
+
+.room-statement-block {
+  border-top: 2px solid var(--botanical-ink);
+  padding-top: clamp(1.5rem, 3vw, 2.25rem);
+  display: grid;
+  gap: 1.1rem;
+}
+
+.surface-ink .room-statement-block {
+  border-top-color: var(--brass-dusk);
+}
+
+.room-statement-quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.9vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  max-width: 24ch;
+}
+
+.room-statement-sub {
+  font-size: 0.95rem;
   line-height: 1.6;
   color: var(--ink-muted);
   max-width: 44ch;
 }
 
-.room-cta-row {
-  padding-top: 0.5rem;
+.surface-ink .room-statement-sub {
+  color: var(--ink-inverse-muted);
+}
+
+.room-photo-large {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+}
+
+.room-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  align-items: center;
+  padding-top: 0.35rem;
+}
+
+/* Group hosting band */
+.hosting-grid {
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: end;
+}
+
+@media (min-width: 860px) {
+  .hosting-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+.hosting-copy {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.hosting-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  align-items: center;
 }
 
 /* --------------------------------------------------------------------------
-   8. Page 3: Menu Ledger (menu.html)
+   8. Page 3: Full Printed Menu Ledger (menu.html)
    -------------------------------------------------------------------------- */
 .menu-controls-band {
   position: sticky;
   top: var(--header-height);
-  z-index: 20;
+  z-index: 25;
   background-color: var(--silk-stone);
   border-bottom: 1px solid var(--rule-light);
 }
@@ -883,12 +1156,12 @@ main {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem 1.5rem;
+  gap: 0.5rem 1.5rem;
 }
 
 .menu-tablist {
   display: flex;
-  gap: clamp(1rem, 2.4vw, 1.75rem);
+  gap: clamp(1rem, 2.4vw, 1.85rem);
   overflow-x: auto;
   scrollbar-width: none;
   max-width: 100%;
@@ -930,7 +1203,7 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.45rem 0.85rem;
+  padding: 0.45rem 0.9rem;
   margin-block: 0.4rem;
   background-color: transparent;
   border: 1px solid var(--rule-strong);
@@ -951,42 +1224,50 @@ main {
   color: var(--silk-stone);
 }
 
-.menu-ledger {
-  padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(3rem, 6vw, 4.5rem);
-  display: grid;
-  gap: clamp(2.5rem, 5vw, 4.25rem);
-}
-
-.menu-group {
-  display: grid;
-  gap: clamp(1.5rem, 3vw, 2.5rem);
-}
-
-.menu-group[hidden] {
+.menu-chapter[hidden] {
   display: none;
 }
 
-@media (min-width: 860px) {
-  .menu-group--with-photo {
-    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-    align-items: start;
+.menu-chapter-rule {
+  border-top: 1px solid var(--rule-light);
+}
+
+.menu-chapter-grid {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.75rem);
+  align-items: start;
+}
+
+@media (min-width: 880px) {
+  .menu-chapter-grid--photo-right {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+
+  .menu-chapter-grid--photo-left {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  }
+
+  .menu-chapter-grid--photo-left .menu-photo-col {
+    order: -1;
   }
 }
 
 .menu-group-header {
   display: grid;
-  gap: 0.45rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--botanical-ink);
+  gap: 0.55rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1.5px solid var(--botanical-ink);
 }
 
 .menu-group-title {
-  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  font-size: clamp(1.8rem, 3.2vw, 2.55rem);
 }
 
 .menu-group-desc {
-  font-size: 0.9375rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
   color: var(--ink-muted);
+  max-width: 56ch;
 }
 
 .dish-list {
@@ -995,11 +1276,15 @@ main {
   padding: 0;
 }
 
+.dish-list--wide {
+  max-width: 58rem;
+}
+
 .dish-row {
-  padding-block: 1.1rem;
+  padding-block: 1.35rem;
   border-bottom: 1px solid var(--rule-light);
   display: grid;
-  gap: 0.3rem;
+  gap: 0.4rem;
 }
 
 .dish-row[hidden] {
@@ -1011,84 +1296,115 @@ main {
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.35rem 1rem;
+  gap: 0.35rem 1.25rem;
 }
 
 .dish-name {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: clamp(1.25rem, 1.9vw, 1.45rem);
   font-weight: 500;
   color: var(--botanical-ink);
 }
 
 .dish-diet {
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--ink-muted);
 }
 
 .dish-desc {
-  font-size: 0.9375rem;
-  line-height: 1.55;
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--ink-muted);
-  max-width: 58ch;
+  max-width: 60ch;
 }
 
-.menu-photo {
+.menu-photo-sushi {
   aspect-ratio: 4 / 5;
 }
 
-.menu-photo--food {
+.menu-photo-food {
   aspect-ratio: 1 / 1;
 }
 
-.menu-empty {
-  background-color: var(--moss-wash);
-  border-top: 2px solid var(--botanical-ink);
-  padding: clamp(1.75rem, 4vw, 2.5rem);
-  display: grid;
-  gap: 1rem;
-  justify-items: start;
+.menu-empty-band {
+  padding-block: var(--band-pad-compact);
 }
 
-.menu-empty[hidden] {
+.menu-empty-band[hidden] {
   display: none;
+}
+
+.menu-empty-box {
+  background-color: var(--moss-wash);
+  border-top: 2px solid var(--botanical-ink);
+  padding: clamp(2rem, 4vw, 3rem);
+  display: grid;
+  gap: 1.1rem;
+  justify-items: start;
 }
 
 .menu-empty-title {
   font-family: var(--font-display);
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   font-weight: 500;
 }
 
-.menu-bottom-bar {
-  background-color: var(--moss-wash);
-  border-top: 1px solid var(--rule-light);
-  padding-block: clamp(1.75rem, 4vw, 2.5rem);
+/* Table Pairing & Group Order Guide */
+.pairing-header {
+  display: grid;
+  gap: 0.8rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
 }
 
-.menu-bottom-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
+.pairing-list {
+  list-style: none;
+  margin: 0 0 clamp(2rem, 4vw, 3rem);
+  padding: 0;
+  border-top: 1px solid var(--rule-dark-strong);
 }
 
-.menu-bottom-copy {
+.pairing-row {
+  border-bottom: 1px solid var(--rule-dark-strong);
+  padding-block: clamp(1.5rem, 3vw, 2.2rem);
+  display: grid;
+  gap: 0.65rem;
+}
+
+@media (min-width: 780px) {
+  .pairing-row {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+    gap: 2.5rem;
+    align-items: baseline;
+  }
+}
+
+.pairing-title {
   font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
   font-weight: 500;
+  color: var(--silk-stone);
+}
+
+.pairing-copy {
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--ink-inverse-muted);
+  max-width: 58ch;
 }
 
 /* --------------------------------------------------------------------------
-   9. Page 4: Reserve & Visit (reserve.html)
+   9. Page 4: Reserve & Concierge Guide (reserve.html)
    -------------------------------------------------------------------------- */
-.reserve-band {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
-  padding-block: clamp(2.5rem, 5vw, 4.5rem);
-  flex: 1 0 auto;
+.reserve-intro-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem 2.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule-light);
 }
 
 .reserve-grid {
@@ -1099,37 +1415,39 @@ main {
 
 @media (min-width: 900px) {
   .reserve-grid {
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
   }
 }
 
-.visit-prose {
+.concierge-aside {
   display: grid;
-  gap: 1.35rem;
+  gap: 1.45rem;
+  align-content: start;
 }
 
-.visit-heading {
-  font-size: clamp(1.65rem, 3vw, 2.2rem);
+.concierge-heading {
+  font-size: clamp(1.75rem, 3.2vw, 2.45rem);
   color: var(--silk-stone);
 }
 
-.visit-text {
+.concierge-text {
   font-size: 0.98rem;
   line-height: 1.65;
   color: var(--ink-inverse-muted);
-  max-width: 54ch;
+  max-width: 52ch;
 }
 
-.visit-hours-block {
+.concierge-hours {
   border-top: 1px solid var(--rule-dark);
   border-bottom: 1px solid var(--rule-dark);
   padding-block: 1.25rem;
   display: grid;
   gap: 0.65rem;
   font-size: 0.96875rem;
+  color: var(--silk-stone);
 }
 
-.visit-actions {
+.concierge-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
@@ -1147,7 +1465,7 @@ main {
 
 .slip-title {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+  font-size: clamp(1.55rem, 2.6vw, 2rem);
   color: var(--silk-stone);
 }
 
@@ -1265,19 +1583,107 @@ select.field-input {
   min-height: 1.25rem;
 }
 
+/* Chapter 3: Finding AD 76 */
+.arrival-grid {
+  display: grid;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .arrival-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  }
+}
+
+.arrival-address-block {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.arrival-address {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+  line-height: 1.3;
+  max-width: 24ch;
+}
+
+.arrival-prose-col {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.arrival-prose {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--ink-muted);
+  max-width: 58ch;
+}
+
+/* Chapter 4: Before You Visit Accordion */
+.faq-header {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.faq-list {
+  border-top: 1px solid var(--rule-strong);
+  max-width: 56rem;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.faq-summary {
+  list-style: none;
+  cursor: pointer;
+  padding-block: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--botanical-ink);
+}
+
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-summary::after {
+  content: '+';
+  font-family: var(--font-body);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--hibiscus-stain);
+  flex-shrink: 0;
+}
+
+.faq-item[open] .faq-summary::after {
+  content: '−';
+}
+
+.faq-answer {
+  padding-bottom: 1.5rem;
+  font-size: 0.96875rem;
+  line-height: 1.68;
+  color: var(--ink-muted);
+  max-width: 62ch;
+}
+
 /* --------------------------------------------------------------------------
    10. Shared Footer Strip
    -------------------------------------------------------------------------- */
 .site-footer {
   background-color: var(--silk-stone);
   border-top: 1px solid var(--rule-light);
-  padding-block: 1.65rem;
-}
-
-.site-footer--dark {
-  background-color: var(--botanical-ink);
-  color: var(--silk-stone);
-  border-top-color: var(--rule-dark);
+  padding-block: 2rem;
 }
 
 .footer-inner {
@@ -1285,7 +1691,7 @@ select.field-input {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.85rem 2rem;
+  gap: 1rem 2rem;
   font-size: 0.9rem;
   color: var(--ink-muted);
 }
@@ -1297,20 +1703,16 @@ select.field-input {
 }
 
 .footer-logo {
-  height: 1.65rem;
+  height: 1.7rem;
   width: auto;
   flex-shrink: 0;
   display: block;
 }
 
-.site-footer--dark .footer-inner {
-  color: var(--ink-inverse-muted);
-}
-
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem;
+  gap: 1.35rem;
 }
 
 .footer-link {
@@ -1323,13 +1725,4 @@ select.field-input {
 .footer-link:hover {
   border-bottom-color: var(--hibiscus-stain);
   color: var(--hibiscus-stain);
-}
-
-.site-footer--dark .footer-link {
-  color: var(--silk-stone);
-  border-bottom-color: var(--rule-dark);
-}
-
-.site-footer--dark .footer-link:hover {
-  border-bottom-color: var(--silk-stone);
 }

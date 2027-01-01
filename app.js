@@ -54,7 +54,6 @@
       let message = '';
 
       if (totalMinutes < 180) {
-        // Post-midnight belongs to previous evening's service window
         const prevDay = (weekday + 6) % 7;
         const closeLimit = isWeekendEvening(prevDay) ? CLOSE_WEEKEND : CLOSE_WEEKDAY;
         if (totalMinutes < closeLimit) {
@@ -108,7 +107,6 @@
 
     const closeDrawer = () => {
       scroller.scrollTo({ left: 0, behavior: 'auto' });
-      // Ensure dialog closes even if reduced motion or zero-width layout skips observer delta
       window.setTimeout(() => {
         if (drawer.open && scroller.scrollLeft < 2) {
           drawer.close();
@@ -162,59 +160,45 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Accessible Room Explorer Tabs (spaces.html)
+     3. Spaces Jump-Nav Active Highlight (spaces.html)
      ------------------------------------------------------------------------ */
-  function initSpaceTabs() {
-    const tablist = document.querySelector('[data-space-tablist]');
-    if (!tablist) return;
+  function initSpaceJumpNav() {
+    const nav = document.querySelector('[data-jump-nav]');
+    if (!nav) return;
 
-    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
-    const panels = tabs.map((tab) =>
-      document.querySelector(`[role="tabpanel"][aria-labelledby="${tab.id}"]`),
-    );
+    const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+    const sections = links
+      .map((link) => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
 
-    const activateTab = (nextTab, focusTab = false) => {
-      tabs.forEach((tab, index) => {
-        const selected = tab === nextTab;
-        tab.setAttribute('aria-selected', String(selected));
-        tab.tabIndex = selected ? 0 : -1;
-        const panel = panels[index];
-        if (panel) {
-          panel.hidden = !selected;
-          if (selected) {
-            panel.tabIndex = 0;
-          } else {
-            panel.removeAttribute('tabindex');
-          }
+    if (!sections.length) return;
+
+    const setActive = (id) => {
+      links.forEach((link) => {
+        const matches = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('is-active', matches);
+        if (matches) {
+          link.setAttribute('aria-current', 'location');
+          link.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        } else {
+          link.removeAttribute('aria-current');
         }
       });
-      nextTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-      if (focusTab) nextTab.focus();
     };
 
-    tabs.forEach((tab, index) => {
-      tab.addEventListener('click', () => activateTab(tab, false));
-      tab.addEventListener('keydown', (event) => {
-        let targetIndex = null;
-        if (event.key === 'ArrowRight') targetIndex = (index + 1) % tabs.length;
-        if (event.key === 'ArrowLeft') targetIndex = (index - 1 + tabs.length) % tabs.length;
-        if (event.key === 'Home') targetIndex = 0;
-        if (event.key === 'End') targetIndex = tabs.length - 1;
-        if (targetIndex !== null) {
-          event.preventDefault();
-          activateTab(tabs[targetIndex], true);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) {
+          setActive(visible[0].target.id);
         }
-      });
-    });
+      },
+      { rootMargin: '-28% 0px -58% 0px', threshold: [0, 0.25] },
+    );
 
-    // Optional deep-link via hash or ?space=slug
-    const requested =
-      new URLSearchParams(window.location.search).get('space') ||
-      window.location.hash.replace('#', '');
-    if (requested) {
-      const match = tabs.find((tab) => tab.dataset.spaceSlug === requested);
-      if (match) activateTab(match, false);
-    }
+    sections.forEach((section) => observer.observe(section));
   }
 
   /* ------------------------------------------------------------------------
@@ -308,9 +292,16 @@
     'live-sushi-bar': 'Live Sushi Bar',
     'floral-dining-room': 'Floral Dining Room',
     'ps5-games-room': 'PS5 & Board-Game Room',
-    'private-group-room': 'Private Group Room (8–10 guests)',
+    'private-room': 'Private Group Room (8–10 guests)',
     'shisha-lounge': 'Shisha Lounge',
     'no-preference': 'Best available table',
+  };
+
+  const SPACE_ALIASES = {
+    'private-group-room': 'private-room',
+    'floral-dining': 'floral-dining-room',
+    'ps5-games': 'ps5-games-room',
+    'sushi-bar': 'live-sushi-bar',
   };
 
   function getIstTodayIso() {
@@ -380,15 +371,14 @@
     const copyBtn = document.getElementById('copy-booking');
     const copyStatus = document.getElementById('copy-status');
 
-    // Default date to today in IST
     const todayIso = getIstTodayIso();
     dateInput.min = todayIso;
     if (!dateInput.value) dateInput.value = todayIso;
 
-    // Pre-select room from ?space= query param
-    const spaceParam = new URLSearchParams(window.location.search).get('space');
-    if (spaceParam && SPACE_LABELS[spaceParam]) {
-      spaceSelect.value = spaceParam;
+    const rawParam = new URLSearchParams(window.location.search).get('space');
+    const normalizedParam = rawParam ? SPACE_ALIASES[rawParam] || rawParam : '';
+    if (normalizedParam && SPACE_LABELS[normalizedParam]) {
+      spaceSelect.value = normalizedParam;
     }
 
     const buildMessage = () => {
@@ -399,7 +389,7 @@
       const spaceLabel = SPACE_LABELS[spaceSelect.value] || 'Best available table';
       return [
         'Hello Zillion - Cafè & Lounge,',
-        `I would like to book a table at AD 76, Salt Lake Sector 1.`,
+        'I would like to book a table at AD 76, Salt Lake Sector 1.',
         `Name: ${name}`,
         `Guests: ${guests}`,
         `Date: ${dateStr}`,
@@ -499,7 +489,6 @@
         await navigator.clipboard.writeText(message);
         copyStatus.textContent = 'Booking message copied';
       } catch {
-        // Clipboard fallback for non-HTTPS local preview contexts
         const textarea = document.createElement('textarea');
         textarea.value = message;
         textarea.setAttribute('readonly', '');
@@ -526,7 +515,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     initLiveStatus();
     initNavDrawer();
-    initSpaceTabs();
+    initSpaceJumpNav();
     initMenuLedger();
     initBookingSlip();
   });
